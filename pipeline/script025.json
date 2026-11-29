@@ -1,0 +1,20 @@
+[
+ {"text": "Brad Pitt's new movie is in cinemas, but two huge chains refused to play it.",
+  "chunks": [["BRAD PITT'S", 3], ["NEW MOVIE", 3], ["IS IN CINEMAS,", 4], ["BUT 2 HUGE", 3], ["CHAINS REFUSED", 4], ["TO PLAY IT.", 3]]},
+ {"text": "And in less than a month, it's on Netflix anyway.",
+  "chunks": [["AND IN LESS", 3], ["THAN A MONTH,", 3], ["IT'S ON NETFLIX", 4], ["ANYWAY.", 3]], "pause": 0.15},
+ {"text": "It's The Further Mis-Adventures of Cliff Booth. Tarantino wrote it, David Fincher directed it.",
+  "chunks": [["IT'S THE FURTHER", 3], ["MIS-ADVENTURES", 4], ["OF CLIFF BOOTH.", 4], ["TARANTINO", 3], ["WROTE IT,", 2], ["DAVID FINCHER", 4], ["DIRECTED IT.", 3]], "pause": 0.2},
+ {"text": "But Netflix gave it just two weeks, on around two hundred fifty IMAX screens.",
+  "chunks": [["BUT NETFLIX", 3], ["GAVE IT JUST", 3], ["2 WEEKS,", 3], ["ON AROUND", 2], ["250", 5], ["IMAX SCREENS.", 4]], "pause": 0.2},
+ {"text": "Regal and Cinemark said no, because it streams on December twenty-third.",
+  "chunks": [["REGAL AND", 3], ["CINEMARK", 3], ["SAID NO,", 2], ["BECAUSE IT", 2], ["STREAMS ON", 3], ["DECEMBER 23.", 5]], "pause": 0.2},
+ {"text": "Still, it reportedly made about five million dollars over Thanksgiving. That's roughly twenty grand a screen.",
+  "chunks": [["STILL, IT", 2], ["REPORTEDLY MADE", 4], ["ABOUT $5 MILLION", 5], ["OVER THANKSGIVING.", 5], ["THAT'S ROUGHLY", 3], ["$20K A SCREEN.", 5]], "pause": 0.2},
+ {"text": "Lowkey, Netflix is testing cinemas, and the cinemas are not having it.",
+  "chunks": [["LOWKEY,", 2], ["NETFLIX IS", 3], ["TESTING CINEMAS,", 4], ["AND THE CINEMAS", 4], ["ARE NOT", 2], ["HAVING IT.", 3]], "pause": 0.25},
+ {"text": "So, would you pay for IMAX, or wait for Netflix?",
+  "chunks": [["SO, WOULD YOU", 3], ["PAY FOR IMAX,", 4], ["OR WAIT", 2], ["FOR NETFLIX?", 3]], "pause": 0.2},
+ {"text": "Full breakdown in Sunday's recap.",
+  "chunks": [["FULL BREAKDOWN", 4], ["IN SUNDAY'S", 3], ["RECAP.", 2]], "pause": 0.2}
+]
