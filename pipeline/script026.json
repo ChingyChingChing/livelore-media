@@ -1,0 +1,22 @@
+[
+ {"text": "What's the longest-running number one song ever? It's not Mariah.",
+  "chunks": [["WHAT'S THE", 2], ["LONGEST-RUNNING", 4], ["NO. 1 SONG", 3], ["EVER?", 2], ["IT'S NOT MARIAH.", 4]]},
+ {"text": "And now, Mariah is coming back to take her crown.",
+  "chunks": [["AND NOW,", 2], ["MARIAH IS", 3], ["COMING BACK", 3], ["TO TAKE", 2], ["HER CROWN.", 3]], "pause": 0.15},
+ {"text": "The song is Choosin' Texas, by country singer Ella Langley.",
+  "chunks": [["THE SONG IS", 3], ["CHOOSIN' TEXAS,", 4], ["BY COUNTRY", 3], ["SINGER", 2], ["ELLA LANGLEY.", 4]], "pause": 0.2},
+ {"text": "Billboard says it's racked up twenty-nine weeks at number one on the Hot 100. No cap, that's the longest run in the chart's history.",
+  "chunks": [["BILLBOARD SAYS", 4], ["IT'S RACKED UP", 3], ["29 WEEKS", 4], ["AT NO. 1", 3], ["ON THE HOT 100.", 4], ["NO CAP,", 2], ["THAT'S THE", 2], ["LONGEST RUN", 3], ["IN THE CHART'S", 3], ["HISTORY.", 2]], "pause": 0.2},
+ {"text": "Back in September, it broke the old record of twenty-two weeks, held by All I Want for Christmas Is You.",
+  "chunks": [["BACK IN", 2], ["SEPTEMBER,", 3], ["IT BROKE", 2], ["THE OLD RECORD", 3], ["OF 22 WEEKS,", 4], ["HELD BY", 2], ["ALL I WANT", 3], ["FOR CHRISTMAS", 3], ["IS YOU.", 2]], "pause": 0.2},
+ {"text": "It also tied Drake's twenty-nine weeks on top in 2018, and he needed three songs to do it.",
+  "chunks": [["IT ALSO TIED", 3], ["DRAKE'S", 2], ["29 WEEKS", 3], ["ON TOP", 2], ["IN 2018,", 3], ["AND HE NEEDED", 3], ["3 SONGS", 3], ["TO DO IT.", 2]], "pause": 0.2},
+ {"text": "But it's December. On the chart dated November twenty-eighth, Mariah rocketed from eighteen to four, with Wham's Last Christmas right behind at five.",
+  "chunks": [["BUT IT'S", 2], ["DECEMBER.", 3], ["ON THE CHART", 3], ["DATED NOV. 28,", 4], ["MARIAH", 2], ["ROCKETED", 3], ["FROM 18", 3], ["TO 4,", 3], ["WITH WHAM'S", 3], ["LAST CHRISTMAS", 4], ["RIGHT BEHIND", 3], ["AT 5.", 2]], "pause": 0.2},
+ {"text": "Lowkey, Texas is locked in, but Christmas songs do not play fair.",
+  "chunks": [["LOWKEY,", 2], ["TEXAS IS", 3], ["LOCKED IN,", 3], ["BUT CHRISTMAS", 3], ["SONGS DO NOT", 3], ["PLAY FAIR.", 3]], "pause": 0.25},
+ {"text": "So, does Texas hold on, or does Mariah take it back?",
+  "chunks": [["SO, DOES", 2], ["TEXAS", 2], ["HOLD ON,", 2], ["OR DOES MARIAH", 4], ["TAKE IT BACK?", 3]], "pause": 0.2},
+ {"text": "Full breakdown in Sunday's recap.",
+  "chunks": [["FULL BREAKDOWN", 4], ["IN SUNDAY'S", 3], ["RECAP.", 2]], "pause": 0.2}
+]
