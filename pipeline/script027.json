@@ -1,0 +1,20 @@
+[
+ {"text": "A game from 2018 just hit a hundred and five thousand players on Steam.",
+  "chunks": [["A GAME", 2], ["FROM 2018", 3], ["JUST HIT", 2], ["105,000", 4], ["PLAYERS", 2], ["ON STEAM.", 3]]},
+ {"text": "And get this... the reason is the biggest game in the world.",
+  "chunks": [["AND GET THIS...", 4], ["THE REASON IS", 3], ["THE BIGGEST", 3], ["GAME IN", 2], ["THE WORLD.", 3]], "pause": 0.15},
+ {"text": "But not how you think!",
+  "chunks": [["BUT NOT", 2], ["HOW YOU THINK!", 3]], "pause": 0.15},
+ {"text": "Red Dead Redemption 2 just crossed a hundred K on Steam for the first time ever, per SteamDB.",
+  "chunks": [["RED DEAD", 3], ["REDEMPTION 2", 4], ["JUST CROSSED", 3], ["100K", 3], ["ON STEAM", 2], ["FOR THE FIRST", 2], ["TIME EVER,", 2], ["PER STEAMDB.", 3]], "pause": 0.2},
+ {"text": "Why now? GTA 6 dropped, but only on PS5 and Xbox. No PC.",
+  "chunks": [["WHY NOW?", 3], ["GTA 6", 2], ["DROPPED,", 2], ["BUT ONLY ON", 3], ["PS5 AND XBOX.", 4], ["NO PC.", 3]], "pause": 0.2},
+ {"text": "So PC players saddled up in Rockstar's cowboy epic instead, with a Black Friday sale reportedly helping.",
+  "chunks": [["SO PC PLAYERS", 3], ["SADDLED UP", 3], ["IN ROCKSTAR'S", 3], ["COWBOY EPIC", 3], ["INSTEAD,", 2], ["WITH A", 2], ["BLACK FRIDAY", 3], ["SALE", 2], ["REPORTEDLY", 3], ["HELPING.", 2]], "pause": 0.2},
+ {"text": "No cap, an eight-year-old game still eating? That's a W.",
+  "chunks": [["NO CAP,", 2], ["AN 8-YEAR-OLD", 4], ["GAME", 2], ["STILL EATING?", 3], ["THAT'S A W.", 3]], "pause": 0.2},
+ {"text": "Would you wait for GTA 6 on PC, or saddle up now?",
+  "chunks": [["WOULD YOU", 2], ["WAIT FOR", 2], ["GTA 6", 2], ["ON PC,", 2], ["OR SADDLE", 2], ["UP NOW?", 2]], "pause": 0.2},
+ {"text": "Full breakdown in Sunday's recap.",
+  "chunks": [["FULL BREAKDOWN", 4], ["IN SUNDAY'S", 3], ["RECAP.", 2]], "pause": 0.2}
+]
