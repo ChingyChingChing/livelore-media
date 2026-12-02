@@ -1,0 +1,387 @@
+[
+ {
+  "text": "Michael Caine was a movie legend, and that wasn't even his real name.",
+  "chunks": [
+   [
+    "MICHAEL CAINE",
+    4
+   ],
+   [
+    "WAS A",
+    2
+   ],
+   [
+    "MOVIE LEGEND,",
+    4
+   ],
+   [
+    "AND THAT",
+    2
+   ],
+   [
+    "WASN'T EVEN",
+    3
+   ],
+   [
+    "HIS REAL NAME.",
+    4
+   ]
+  ]
+ },
+ {
+  "text": "And he only found it by looking out of a phone box!",
+  "chunks": [
+   [
+    "AND HE ONLY",
+    3
+   ],
+   [
+    "FOUND IT",
+    2
+   ],
+   [
+    "BY LOOKING",
+    3
+   ],
+   [
+    "OUT OF A",
+    2
+   ],
+   [
+    "PHONE BOX!",
+    4
+   ]
+  ],
+  "pause": 0.15
+ },
+ {
+  "text": "Sir Michael Caine, the two-time Oscar winner, has died at ninety-three.",
+  "chunks": [
+   [
+    "SIR MICHAEL",
+    3
+   ],
+   [
+    "CAINE,",
+    2
+   ],
+   [
+    "THE 2-TIME",
+    3
+   ],
+   [
+    "OSCAR WINNER,",
+    4
+   ],
+   [
+    "HAS DIED",
+    3
+   ],
+   [
+    "AT 93.",
+    3
+   ]
+  ],
+  "pause": 0.25
+ },
+ {
+  "text": "His family says he died peacefully at home, surrounded by family.",
+  "chunks": [
+   [
+    "HIS FAMILY SAYS",
+    4
+   ],
+   [
+    "HE DIED",
+    2
+   ],
+   [
+    "PEACEFULLY",
+    3
+   ],
+   [
+    "AT HOME,",
+    2
+   ],
+   [
+    "SURROUNDED",
+    3
+   ],
+   [
+    "BY FAMILY.",
+    3
+   ]
+  ],
+  "pause": 0.25
+ },
+ {
+  "text": "Born Maurice Micklewhite, he needed a new stage name, fast.",
+  "chunks": [
+   [
+    "BORN MAURICE",
+    3
+   ],
+   [
+    "MICKLEWHITE,",
+    4
+   ],
+   [
+    "HE NEEDED",
+    2
+   ],
+   [
+    "A NEW",
+    2
+   ],
+   [
+    "STAGE NAME,",
+    3
+   ],
+   [
+    "FAST.",
+    2
+   ]
+  ],
+  "pause": 0.2
+ },
+ {
+  "text": "Calling his agent from a phone box in Leicester Square, he spotted a cinema showing The Caine Mutiny.",
+  "chunks": [
+   [
+    "CALLING",
+    2
+   ],
+   [
+    "HIS AGENT",
+    3
+   ],
+   [
+    "FROM A",
+    2
+   ],
+   [
+    "PHONE BOX",
+    3
+   ],
+   [
+    "IN LEICESTER",
+    3
+   ],
+   [
+    "SQUARE,",
+    2
+   ],
+   [
+    "HE SPOTTED",
+    3
+   ],
+   [
+    "A CINEMA",
+    2
+   ],
+   [
+    "SHOWING",
+    2
+   ],
+   [
+    "THE CAINE",
+    3
+   ],
+   [
+    "MUTINY.",
+    3
+   ]
+  ],
+  "pause": 0.2
+ },
+ {
+  "text": "He joked that if he'd looked the other way, he'd be Michael One Hundred and One Dalmatians.",
+  "chunks": [
+   [
+    "HE JOKED",
+    2
+   ],
+   [
+    "IF HE'D",
+    2
+   ],
+   [
+    "LOOKED THE",
+    2
+   ],
+   [
+    "OTHER WAY,",
+    3
+   ],
+   [
+    "HE'D BE",
+    2
+   ],
+   [
+    "MICHAEL",
+    2
+   ],
+   [
+    "101",
+    3
+   ],
+   [
+    "DALMATIANS.",
+    3
+   ]
+  ],
+  "pause": 0.25
+ },
+ {
+  "text": "Then came over a hundred and thirty films, and six Oscar nominations in five decades.",
+  "chunks": [
+   [
+    "THEN CAME",
+    2
+   ],
+   [
+    "OVER 130",
+    3
+   ],
+   [
+    "FILMS,",
+    2
+   ],
+   [
+    "AND 6 OSCAR",
+    3
+   ],
+   [
+    "NOMINATIONS",
+    3
+   ],
+   [
+    "IN 5 DECADES.",
+    4
+   ]
+  ],
+  "pause": 0.2
+ },
+ {
+  "text": "He won twice, for Hannah and Her Sisters, and The Cider House Rules.",
+  "chunks": [
+   [
+    "HE WON TWICE,",
+    3
+   ],
+   [
+    "FOR HANNAH",
+    3
+   ],
+   [
+    "AND HER SISTERS,",
+    3
+   ],
+   [
+    "AND THE CIDER",
+    3
+   ],
+   [
+    "HOUSE RULES.",
+    3
+   ]
+  ],
+  "pause": 0.2
+ },
+ {
+  "text": "And for a generation, he was Alfred, in eight Christopher Nolan films.",
+  "chunks": [
+   [
+    "AND FOR A",
+    2
+   ],
+   [
+    "GENERATION,",
+    3
+   ],
+   [
+    "HE WAS ALFRED,",
+    4
+   ],
+   [
+    "IN 8",
+    2
+   ],
+   [
+    "CHRISTOPHER",
+    3
+   ],
+   [
+    "NOLAN FILMS.",
+    3
+   ]
+  ],
+  "pause": 0.2
+ },
+ {
+  "text": "A London kid named after a cinema sign, who ended up a knight.",
+  "chunks": [
+   [
+    "A LONDON KID",
+    3
+   ],
+   [
+    "NAMED AFTER",
+    2
+   ],
+   [
+    "A CINEMA SIGN,",
+    3
+   ],
+   [
+    "WHO ENDED UP",
+    3
+   ],
+   [
+    "A KNIGHT.",
+    3
+   ]
+  ],
+  "pause": 0.3
+ },
+ {
+  "text": "So, what's your favourite Michael Caine role?",
+  "chunks": [
+   [
+    "SO, WHAT'S",
+    2
+   ],
+   [
+    "YOUR FAVOURITE",
+    3
+   ],
+   [
+    "MICHAEL CAINE",
+    3
+   ],
+   [
+    "ROLE?",
+    2
+   ]
+  ],
+  "pause": 0.2
+ },
+ {
+  "text": "Full breakdown in Sunday's recap.",
+  "chunks": [
+   [
+    "FULL BREAKDOWN",
+    4
+   ],
+   [
+    "IN SUNDAY'S",
+    3
+   ],
+   [
+    "RECAP.",
+    2
+   ]
+  ],
+  "pause": 0.2
+ }
+]
