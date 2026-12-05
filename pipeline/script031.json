@@ -1,0 +1,251 @@
+[
+ {
+  "text": "One Piece has over eleven hundred and fifty episodes. Netflix is starting it all over again.",
+  "chunks": [
+   [
+    "ONE PIECE HAS",
+    3
+   ],
+   [
+    "OVER 1,150",
+    4
+   ],
+   [
+    "EPISODES.",
+    3
+   ],
+   [
+    "NETFLIX IS",
+    2
+   ],
+   [
+    "STARTING IT",
+    2
+   ],
+   [
+    "ALL OVER AGAIN.",
+    3
+   ]
+  ]
+ },
+ {
+  "text": "And get this... the whole first season is just 7 episodes!",
+  "chunks": [
+   [
+    "AND GET THIS...",
+    4
+   ],
+   [
+    "THE WHOLE",
+    2
+   ],
+   [
+    "FIRST SEASON",
+    3
+   ],
+   [
+    "IS JUST",
+    2
+   ],
+   [
+    "7 EPISODES!",
+    4
+   ]
+  ],
+  "pause": 0.15
+ },
+ {
+  "text": "That's about 5 hours. So is it a W, or are we cooked?",
+  "chunks": [
+   [
+    "THAT'S ABOUT",
+    2
+   ],
+   [
+    "5 HOURS.",
+    4
+   ],
+   [
+    "SO IS IT",
+    2
+   ],
+   [
+    "A W,",
+    3
+   ],
+   [
+    "OR ARE WE",
+    2
+   ],
+   [
+    "COOKED?",
+    3
+   ]
+  ],
+  "pause": 0.2
+ },
+ {
+  "text": "It's called The One Piece, from WIT Studio, the team behind early Attack on Titan.",
+  "chunks": [
+   [
+    "IT'S CALLED",
+    2
+   ],
+   [
+    "THE ONE PIECE,",
+    4
+   ],
+   [
+    "FROM WIT STUDIO,",
+    3
+   ],
+   [
+    "THE TEAM",
+    2
+   ],
+   [
+    "BEHIND EARLY",
+    2
+   ],
+   [
+    "ATTACK ON TITAN.",
+    3
+   ]
+  ],
+  "pause": 0.2
+ },
+ {
+  "text": "Season 1 covers about the first 50 chapters, right up to Luffy meeting Sanji.",
+  "chunks": [
+   [
+    "SEASON 1",
+    3
+   ],
+   [
+    "COVERS ABOUT",
+    2
+   ],
+   [
+    "THE FIRST",
+    2
+   ],
+   [
+    "50 CHAPTERS,",
+    4
+   ],
+   [
+    "RIGHT UP TO",
+    2
+   ],
+   [
+    "LUFFY MEETING",
+    3
+   ],
+   [
+    "SANJI.",
+    3
+   ]
+  ],
+  "pause": 0.2
+ },
+ {
+  "text": "The new trailer just dropped, and all 7 episodes hit Netflix worldwide on February 4th.",
+  "chunks": [
+   [
+    "THE NEW TRAILER",
+    3
+   ],
+   [
+    "JUST DROPPED,",
+    2
+   ],
+   [
+    "AND ALL 7",
+    3
+   ],
+   [
+    "EPISODES HIT",
+    2
+   ],
+   [
+    "NETFLIX",
+    2
+   ],
+   [
+    "WORLDWIDE",
+    2
+   ],
+   [
+    "ON FEB 4.",
+    4
+   ]
+  ],
+  "pause": 0.2
+ },
+ {
+  "text": "Lowkey, the perfect jumping-on point, no cap.",
+  "chunks": [
+   [
+    "LOWKEY,",
+    2
+   ],
+   [
+    "THE PERFECT",
+    2
+   ],
+   [
+    "JUMPING-ON",
+    3
+   ],
+   [
+    "POINT,",
+    2
+   ],
+   [
+    "NO CAP.",
+    2
+   ]
+  ],
+  "pause": 0.2
+ },
+ {
+  "text": "Would you rewatch One Piece from the start?",
+  "chunks": [
+   [
+    "WOULD YOU",
+    2
+   ],
+   [
+    "REWATCH",
+    3
+   ],
+   [
+    "ONE PIECE",
+    3
+   ],
+   [
+    "FROM THE START?",
+    3
+   ]
+  ],
+  "pause": 0.2
+ },
+ {
+  "text": "Full breakdown in Sunday's recap.",
+  "chunks": [
+   [
+    "FULL BREAKDOWN",
+    4
+   ],
+   [
+    "IN SUNDAY'S",
+    3
+   ],
+   [
+    "RECAP.",
+    2
+   ]
+  ],
+  "pause": 0.2
+ }
+]
