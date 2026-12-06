@@ -1,0 +1,353 @@
+[
+ {
+  "text": "Two Mamma Mia movies... and Amanda Seyfried was never allowed to sing Mamma Mia?",
+  "chunks": [
+   [
+    "2 MAMMA MIA",
+    4
+   ],
+   [
+    "MOVIES...",
+    2
+   ],
+   [
+    "AND AMANDA",
+    2
+   ],
+   [
+    "SEYFRIED",
+    3
+   ],
+   [
+    "WAS NEVER",
+    3
+   ],
+   [
+    "ALLOWED TO SING",
+    3
+   ],
+   [
+    "MAMMA MIA?",
+    4
+   ]
+  ]
+ },
+ {
+  "text": "And get this... she almost played Regina George in Mean Girls!",
+  "chunks": [
+   [
+    "AND GET THIS...",
+    4
+   ],
+   [
+    "SHE ALMOST",
+    3
+   ],
+   [
+    "PLAYED",
+    2
+   ],
+   [
+    "REGINA GEORGE",
+    4
+   ],
+   [
+    "IN MEAN GIRLS!",
+    4
+   ]
+  ],
+  "pause": 0.15
+ },
+ {
+  "text": "She spilled all of it live on SNL, and she ate.",
+  "chunks": [
+   [
+    "SHE SPILLED",
+    2
+   ],
+   [
+    "ALL OF IT",
+    2
+   ],
+   [
+    "LIVE ON SNL,",
+    4
+   ],
+   [
+    "AND SHE ATE.",
+    3
+   ]
+  ],
+  "pause": 0.2
+ },
+ {
+  "text": "It was her first time hosting, and she says she'd turned it down quite a few times.",
+  "chunks": [
+   [
+    "HER FIRST TIME",
+    3
+   ],
+   [
+    "HOSTING,",
+    3
+   ],
+   [
+    "AND SHE SAYS",
+    2
+   ],
+   [
+    "SHE'D TURNED IT",
+    2
+   ],
+   [
+    "DOWN QUITE",
+    2
+   ],
+   [
+    "A FEW TIMES.",
+    3
+   ]
+  ],
+  "pause": 0.2
+ },
+ {
+  "text": "Why? Live TV is one of her biggest fears. She even joked it should be called Saturday Night Taped.",
+  "chunks": [
+   [
+    "WHY?",
+    2
+   ],
+   [
+    "LIVE TV IS",
+    3
+   ],
+   [
+    "1 OF HER",
+    2
+   ],
+   [
+    "BIGGEST FEARS.",
+    4
+   ],
+   [
+    "SHE EVEN JOKED",
+    2
+   ],
+   [
+    "IT SHOULD BE",
+    2
+   ],
+   [
+    "SATURDAY",
+    2
+   ],
+   [
+    "NIGHT TAPED.",
+    4
+   ]
+  ],
+  "pause": 0.2
+ },
+ {
+  "text": "In her monologue, she said she auditioned for Regina and nearly got it, before landing Karen instead.",
+  "chunks": [
+   [
+    "IN HER",
+    2
+   ],
+   [
+    "MONOLOGUE,",
+    2
+   ],
+   [
+    "SHE AUDITIONED",
+    3
+   ],
+   [
+    "FOR REGINA",
+    3
+   ],
+   [
+    "AND NEARLY",
+    2
+   ],
+   [
+    "GOT IT,",
+    3
+   ],
+   [
+    "BEFORE LANDING",
+    2
+   ],
+   [
+    "KAREN INSTEAD.",
+    4
+   ]
+  ],
+  "pause": 0.2
+ },
+ {
+  "text": "Then the big confession: they didn't let her sing that song in the first two movies.",
+  "chunks": [
+   [
+    "THEN THE BIG",
+    2
+   ],
+   [
+    "CONFESSION:",
+    3
+   ],
+   [
+    "THEY DIDN'T",
+    2
+   ],
+   [
+    "LET HER SING",
+    3
+   ],
+   [
+    "THAT SONG",
+    2
+   ],
+   [
+    "IN THE FIRST",
+    2
+   ],
+   [
+    "2 MOVIES.",
+    4
+   ]
+  ],
+  "pause": 0.2
+ },
+ {
+  "text": "So her one demand for a third film? She sings it. She even pitched a title... Mamma Three-ah!",
+  "chunks": [
+   [
+    "SO HER 1",
+    2
+   ],
+   [
+    "DEMAND FOR",
+    2
+   ],
+   [
+    "A 3RD FILM?",
+    3
+   ],
+   [
+    "SHE SINGS IT.",
+    3
+   ],
+   [
+    "SHE EVEN",
+    2
+   ],
+   [
+    "PITCHED A TITLE...",
+    3
+   ],
+   [
+    "MAMMA THREE-A!",
+    4
+   ]
+  ],
+  "pause": 0.2
+ },
+ {
+  "text": "Then she sang it with the whole crowd. No third movie is confirmed yet, though.",
+  "chunks": [
+   [
+    "THEN SHE",
+    2
+   ],
+   [
+    "SANG IT",
+    3
+   ],
+   [
+    "WITH THE",
+    2
+   ],
+   [
+    "WHOLE CROWD.",
+    3
+   ],
+   [
+    "NO 3RD MOVIE",
+    3
+   ],
+   [
+    "IS CONFIRMED",
+    2
+   ],
+   [
+    "YET, THOUGH.",
+    3
+   ]
+  ],
+  "pause": 0.2
+ },
+ {
+  "text": "Facing your biggest fear on live TV? Main character energy, fr.",
+  "chunks": [
+   [
+    "FACING YOUR",
+    2
+   ],
+   [
+    "BIGGEST FEAR",
+    3
+   ],
+   [
+    "ON LIVE TV?",
+    3
+   ],
+   [
+    "MAIN CHARACTER",
+    3
+   ],
+   [
+    "ENERGY, FR.",
+    3
+   ]
+  ],
+  "pause": 0.2
+ },
+ {
+  "text": "Would you watch Mamma Three-ah?",
+  "chunks": [
+   [
+    "WOULD YOU",
+    2
+   ],
+   [
+    "WATCH",
+    2
+   ],
+   [
+    "MAMMA THREE-A?",
+    4
+   ]
+  ],
+  "pause": 0.2
+ },
+ {
+  "text": "Full breakdown in Sunday's recap.",
+  "chunks": [
+   [
+    "FULL BREAKDOWN",
+    4
+   ],
+   [
+    "IN SUNDAY'S",
+    3
+   ],
+   [
+    "RECAP.",
+    2
+   ]
+  ],
+  "pause": 0.2
+ }
+]
