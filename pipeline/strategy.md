@@ -10,30 +10,30 @@ the task instructions (2-source fact checks, no criminal-allegation stories, ori
 Data source: python3 pipeline/yt_analytics.py (YouTube Analytics API: per-video views, engaged views, avg view
 duration, retention curves). Metricool stats are no longer needed.
 
-Last updated: 2026-11-30 (weekly review; YouTube data runs to Nov 27, ~2-3 days lag; 19 Shorts with data)
+Last updated: 2026-12-07 (weekly review; YouTube data runs to Dec 4, ~2-3 days lag; 25 Shorts with data, #28 only 1 day)
 
-## What our data says (YouTube Analytics, pulled 2026-11-30, data to Nov 27)
-- Channel: Nov 21-27 had 3,493 views (~500/day), up 47% on Nov 14-20 (2,381). Engaged views 1,341 (38%). Subs 5
-  (+1 this week). Watch time 619 min.
-- Voice is settled: bm_george (5 Shorts: #3, #5, #7, #21, #22) averages 61% retention vs 38% for am_puck at 1.3
-  (6 Shorts: #13-16, #19, #20) and 41% for the other voices. Median views 591 vs 439.
-- Best this week: #21 Miss Universe (39 s, bm_george, lofi): 81% retention, 92% still watching at 11 s, 418 views.
-  Its sentence 2 raised the stakes ("And get this... she reportedly walked her first runway in February!").
-- Worst: #19 Golden Horse (38 s, am_puck 1.3): 82 views, 32% retention, 32% engaged. The curve fell from 96% at
-  5 s to 31% at 11 s, the steepest drop we have measured, while sentence 2 ("On Sunday in Taipei, We Are Born Good
-  took the top prize...") was playing: a day, a city and an award name. Niche HK story too.
-- The 5-11 s drop is still on every curve, and it starts exactly where the script turns into background:
-  #20 "He debuted it live on October 24th..." (-24 pts in 2 s at 5 s), #22 "First up: a five-member boy group..."
-  (-16 at 5.4 s), #14 "...opens this Friday, November 20th" (-15 at 6 s), #21 "Meet Jennifer Barreto..." (-19 at 7 s).
-  The visuals already change scene at ~5 s, so this is a script problem, not a render problem.
-- Hooks (15 Shorts with data): contradiction median 568 views / 47% retention, surprising_number 485 / 51%,
-  direct_question 343 / 40% (3 Shorts), nobody_talking_about 114 / 45%. #20 still used nobody_talking_about.
-- Length test (from #17): short arm #19 34%, #21 81%; long arm #20 47%, #22 45%. Only 2 per arm, and voice differs
-  inside the arms. No call yet.
-- Music test (from #21): lofi #21 81%, #22 45%; no-music arm has no data (#23 failed to publish, #24 goes out Dec 1).
-- Projection: at ~500 views/day we would reach ~45,000 Shorts views per 90 days (YPP needs 10M) and ~1-2 subs/week
-  (YPP needs 1,000). We are nowhere near YPP; the only lever that compounds is retention in the first 12 s, which
-  decides whether YouTube pushes a Short past its test audience.
+## What our data says (YouTube Analytics, pulled 2026-12-07, data to Dec 4)
+- Channel: Nov 28-Dec 4 had 2,693 views (~385/day), DOWN 23% on Nov 21-27 (3,485). Engaged views 1,171 (43%, up
+  from 38%). Watch time 593 min (-4%). Subs +1 (6 total). 28-day total 11,351 views.
+- Fresher public counts (not lagged): #29 Spotify Wrapped already 1,099 views, #25 Cliff Booth 972, #22 981.
+- Best (with full data): #25 Brad Pitt / Cliff Booth (39 s, contradiction, lofi): 966 views, 46% stayed, 51%
+  retention. One line, three famous names (Pitt, Tarantino, Fincher) + Netflix + a clear conflict ("2 chains refused").
+- Worst: #27 Red Dead 2 on Steam (40 s, surprising_number, no music): 60 views, 27% stayed, 42% retention. The hook
+  hid the name ("A game from 2018...") behind a niche stat (105,000 Steam players), and sentence 3 "But not how you
+  think!" was an empty tease: -25 pts in 2 s at 9.6 s, the steepest drop of the week.
+  #26 Ella Langley (32% stayed, 238 views): hook said Mariah, but the story was about a singer most viewers don't know.
+- The 5-11 s drop did NOT shrink after the 2026-11-30 script rule. Points lost between 3 s and 11 s: #14-#22 median
+  ~40; #24-#27 (all passed hook_check) 49, 42, 40, 56. The drop starts at 5-7 s whatever sentence is playing
+  (#22 sentence 3 at 6.3 s, #24 sentence 2 at 4.3 s, both drop 5-7 s). So the script rule alone is not enough;
+  this week we add a visual open loop (tease bar, below). The script rule stays.
+- Hooks (bm_george era, #21-#27): contradiction 46-51% retention, 966-980 views (2 Shorts); surprising_number 42-79%,
+  60-447 views (3); direct_question 44%, 238 views (1). Too few to drop any type; contradiction leads on views.
+- Length test: short arm #21 79% / 31 s avg, #25 51% / 20 s, #27 42% / 17 s; long arm #22 46% / 25 s, #24 53% /
+  27 s, #26 44% / 22 s. 3 per arm: no call. Decide next week (#28-#33 will have data).
+- Music test: lofi #21 79, #22 46, #25 51, #26 44 (median 48.5%); none #24 53, #27 42 (median 47.5%). No call.
+- Projection: ~385-500 views/day = ~35,000-45,000 Shorts views per 90 days (YPP needs 10M, we are at ~0.4% of the
+  pace) and ~1 sub/week (YPP needs 1,000). Views come in spikes of ~1,000 on big-name stories; niche stories get
+  60-240. Retention in the first 12 s and big recognisable names are the only levers that have moved anything.
 
 ## Topics
 OWNER INSTRUCTION (2026-11-27): this is a WORLDWIDE pop culture channel. The Asia angle is a flavour, not the default.
@@ -49,6 +49,10 @@ Recent runs drifted: 12 of the last 14 Shorts were logged Asia-angle and 2 of th
 - Favour: big names people already know (major films/box office, GTA, BTS, Nintendo, Netflix hits, Taylor Swift-level
   music news, dictionaries/internet culture) with a surprising number or twist (data: these got 880-1,180 views;
   niche local stories got 32-104).
+- Name the famous person/brand/franchise in the FIRST spoken line and first on-screen text (Brad Pitt, Spotify,
+  PlayStation, GTA). Don't hide it behind "a game", "this movie", "a singer" (#27 hid it: 60 views, 27% stayed).
+  If the story's main person is not widely known outside one country (#26 Ella Langley), only pick it when the
+  hook can be carried by a name people know AND that name stays central to the story. (new 2026-12-07, 2 Shorts of evidence: soft rule)
 - Avoid: stories older than ~3 days unless there is a fresh angle; any topic or franchise covered in the last 21 days.
 
 ## Hooks (first 3 seconds)
@@ -68,10 +72,25 @@ Recent runs drifted: 12 of the last 14 Shorts were logged Asia-angle and 2 of th
   explainer starts.
 - Run `python3 hook_check.py scriptNNN.json HOOK_TYPE` after writing the script and before voice.py. Fix every
   WARN. (It flags #14, #19, #20, #22 and #25 openings; it passes #23 and #24.)
-- The render keeps the hard scene change at ~5 s (new colour/scene, gold pill, punch-in). No change to render.py.
+- No empty teases. Every tension line must carry a concrete fact. "But not how you think!" (#27) lost 25 pts in 2 s.
+- The render keeps the hard scene change at ~5 s (new colour/scene, gold pill, punch-in).
+
+## Tease bar (NEW house style from Short 034, 2026-12-07)
+- Why: the 5-7 s drop stayed the same after the script fix (3-11 s loss median ~40 pts before, 40-56 after), so we
+  add a visual open loop: a small gold-outlined bar at the top that asks the question the Short answers later.
+- How: in renderNNN.py set r.TEASE = (ST[1], ST[k], "TEXT") where ST[k] is the start of the sentence that gives the
+  answer (end it there; never longer than ~25 s). render.py draws it; callout pills move down to sit under it, so
+  keep scene art/text below ~y=480 while the bar is on.
+- Text: a question or "wait for..." line, max ~26 characters, plain text (no emoji: the font can't draw them),
+  e.g. "WHAT DO CRITICS SAY?", "WHO'S THE REAL MVP?", "WHY DID 2 CHAINS SAY NO?". It must be answered in the video
+  (no clickbait). Log it in the shorts_log.csv topic text as "tease: ...".
+- Applies to every Short, both length arms and both music arms, so the running tests stay fair. Next review compares
+  the 3-11 s loss of #34+ against #24-#33 (baseline median ~45 pts). Remove it if it does not help after ~7 Shorts.
+- Check one still at ~6 s and one at ~15 s before uploading (bar readable, not covering the bug or scene text).
 
 ## Length
-- TEST (from Short 17, keep running until ~5 Shorts per arm on bm_george): odd-numbered Shorts ~35-40 s of
+- TEST (from Short 17, keep running until ~5 Shorts per arm on bm_george; 3 per arm with data on 2026-12-07,
+  decide at the 2026-12-14 review): odd-numbered Shorts ~35-40 s of
   narration, even-numbered ~48-52 s. Hard limit 58 s. Log the real length_s. Judge by retention % AND average view
   seconds (short arm so far 12 s / 31 s, long arm 24 s / 24 s).
 - For a ~35-40 s Short: one hook line, 3-4 fact beats, one payoff, one short CTA. Cut context, not facts or sourcing.
@@ -93,8 +112,8 @@ Recent runs drifted: 12 of the last 14 Shorts were logged Asia-angle and 2 of th
 ## Music
 - TEST from Short 21 (keep running): original lofi from music.py under the voice on Shorts where (number mod 4) is
   1 or 2 (21, 22, 25, 26, 29, 30, ...); no music on the others (23, 24, 27, 28, ...). Log the music column.
-  Run: python3 music.py lofi in/vo.wav in/vo.wav after voice.py. Judge by retention %. Data so far: lofi 2 Shorts,
-  none 0 Shorts.
+  Run: python3 music.py lofi in/vo.wav in/vo.wav after voice.py. Judge by retention %. Data so far (2026-12-07):
+  lofi 4 Shorts median 48.5%, none 2 Shorts median 47.5%. Decide at the 2026-12-14 review.
 
 ## Post time
 - 07:00 Asia/Hong_Kong daily. Allowed range for changes: 06:00-22:00 HKT, one daily slot.
@@ -107,6 +126,12 @@ Recent runs drifted: 12 of the last 14 Shorts were logged Asia-angle and 2 of th
   Short 18 went live late, on Nov 29.
 
 ## Changelog
+- 2026-12-07: weekly review (data to Dec 4). Views -23% week on week (2,693 vs 3,485); engaged share up 38% -> 43%;
+  subs 5 -> 6. (1) NEW tease bar in render.py (r.TEASE) as house style from #34, because the 3-11 s loss did not
+  shrink after the script rule (#24-#27: 40-56 pts vs ~40 before). Previewed on #33 stills before commit.
+  (2) Name the famous name in line 1 (#27 hid it: 60 views, 27% stayed; #25 named 3 stars: 966 views) - soft rule.
+  (3) No empty tease lines (#27 "But not how you think!": -25 pts in 2 s). (4) Length and music tests continue
+  (3 and 4/2 Shorts per arm); both get decided next week. Voice, speed, music code, post time unchanged.
 - 2026-11-30: weekly review (data to Nov 27). Views +47% week on week (3,493 vs 2,381); subs 4 -> 5.
   (1) Voice bm_george 1.18 confirmed (61% vs 38% retention, 5 vs 6 Shorts). (2) First-12-seconds rule made
   mandatory and extended to sentence 3, with new hook_check.py lint, because the steepest drop on every curve

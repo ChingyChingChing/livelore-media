@@ -451,6 +451,28 @@ CALLOUTS = [  # (start, end, key, text, emoji) — exact wording from the brief,
     (39.32, 42.00, "co4", "KING GHIDORAH?!", None),
 ]
 CAPS = captions()
+# Open-loop tease bar (house style from Short 034, weekly review 2026-12-07): a short unanswered question shown at the
+# top from the end of the hook (~3-5 s) until the payoff sentence starts. Daily render files set
+# r.TEASE = (start_s, end_s, "TEXT") e.g. (ST[1], ST[4], "WHY? ANSWER AT THE END"). None = no bar.
+TEASE = None
+
+def draw_tease(c, g):
+    if not TEASE:
+        return False
+    s, e, text = TEASE
+    if not (s <= g < e):
+        return False
+    lt = g - s
+    text = "".join(ch for ch in text if ord(ch) < 0x2000).strip()  # Inter has no emoji: plain text only
+    img = T(("tease", text), text, 52 if len(text) <= 24 else 44, fill=GOLD, weight="Black")
+    bar = Image.new("RGBA", (img.width + 64, img.height + 30), (0, 0, 0, 0))
+    ImageDraw.Draw(bar).rounded_rectangle([0, 0, bar.width, bar.height], 22, fill=(10, 10, 16, 215),
+                                          outline=GOLD + (255,), width=4)
+    bar.alpha_composite(img, (32, 13))
+    pulse = 1.0 + 0.03 * math.sin(g * 6.0)
+    sc = min(pulse * (1.0 + 0.3 * (1 - ease(lt / 0.25))), (W - 60) / bar.width)
+    paste_center(c, bar, W / 2, 292, scale=sc, alpha=min(ease(lt / 0.15), ease((e - g) / 0.2)))
+    return True
 
 def draw_callout(c, g):
     for s, e, key, text, _ in CALLOUTS:
@@ -461,7 +483,8 @@ def draw_callout(c, g):
             ImageDraw.Draw(pill).rounded_rectangle([0, 0, pill.width, pill.height], 26, fill=GOLD + (255,))
             pill.alpha_composite(img, (35, 14))
             sc = min(1.0 + 0.5 * (1 - ease(lt / 0.22)), (W - 60) / pill.width)  # never wider than the frame
-            paste_center(c, pill, W / 2, 330, scale=sc, alpha=min(ease(lt / 0.1), ease((e - g) / 0.15)))
+            cy = 420 if (TEASE and TEASE[0] <= g < TEASE[1]) else 330  # sit under the tease bar
+            paste_center(c, pill, W / 2, cy, scale=sc, alpha=min(ease(lt / 0.1), ease((e - g) / 0.15)))
 
 def draw_caption(c, g):
     for s, e, text in CAPS:
@@ -488,6 +511,7 @@ def frame(g):
     out = Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8)).convert("RGBA")
     if cut_age < 0.1 and g > 0.2:  # quick white flash on every cut
         out.alpha_composite(Image.new("RGBA", (W, H), (255, 255, 255, int(120 * (1 - cut_age / 0.1)))))
+    draw_tease(out, g)
     draw_callout(out, g)
     draw_caption(out, g)
     draw_bug(out)

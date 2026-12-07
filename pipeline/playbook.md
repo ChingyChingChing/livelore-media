@@ -2,7 +2,7 @@
 
 How to make a Short that people watch to the end. The daily task reads this with strategy.md before writing each script.
 strategy.md = what OUR data says (wins when they disagree). playbook.md = what research on short-form video says.
-The weekly task refreshes this file. Last updated: 2026-11-23 (research only; still no per-video channel data).
+The weekly task refreshes this file. Last updated: 2026-12-07 (research + our own retention data).
 
 ## What YouTube rewards (how distribution works)
 - Each Short is first shown to a small test audience; if they watch and don't swipe, it is pushed wider. "The audience is the algorithm." (YouTube Shorts lead Todd Sherman, Creator Insider 2023, via OutlierKit; vidIQ 2026)
@@ -59,6 +59,21 @@ The weekly task refreshes this file. Last updated: 2026-11-23 (research only; st
 - Shorts Series (official): YouTube now lets creators group Shorts into TV-style seasons with sequential playback. (MediaPost https://www.mediapost.com/publications/article/419074/youtube-rolls-out-shorts-series-subscriptions.html ; Tubefilter https://www.tubefilter.com/2026/09/24/made-on-youtube-shorts-series-microdramas/amp/). Claims that series convert ~67% more subscribers all trace to one secondhand analysis: UNVERIFIED. Possible later test once the length/music tests finish (e.g. a recurring "Box Office Check" series).
 - Shorts-to-subscriber conversion benchmarks disagree wildly (0.05% to ~1.9%); ours is ~0.06% (5 subs / ~8.7k views). Don't chase a vendor number; compare to our own baseline. (virvid https://virvid.ai/blog/turning-shorts-views-into-subscribers-2026 ; fluxnote https://fluxnote.io/guides/youtube-shorts-to-subscribers-strategy-2026 ; both vendor)
 
+## Research update 2026-12-07 (mostly vendor guides; little new and nothing dated December)
+- Open loop on screen: several guides suggest keeping on-screen text that asks a specific question the viewer can't
+  answer yet, plus a "pattern interrupt" in the first ~5 s. One claims +23% retention for an early pattern interrupt:
+  UNVERIFIED, no method. (Aibrify Shorts retention-curve playbook, Apr 2026 https://aibrify.com/en/blog/youtube-shorts-retention-curve-playbook ;
+  OpusClip retention graphs https://www.opus.pro/blog/youtube-retention-graphs-explained ; vendor) -> our new tease bar.
+- Same guides warn that misleading hooks, delayed answers and fake loops can lift a metric briefly but annoy viewers.
+  So the tease must be answered in the video. (Aibrify, vendor)
+- News Shorts: freshness matters for news (YouTube, via TechCrunch 2023 https://techcrunch.com/2023/08/25/youtube-demystifies-the-shorts-algorithm-views-and-answers-other-creator-questions/ ).
+  One guide says post within ~30 min of a breaking story and 3-5 Shorts/day: UNVERIFIED and not realistic for our
+  2-source fact checks. (FluxNote https://fluxnote.io/guides/youtube-news-shorts-strategy-2026 , vendor)
+- Track average % viewed, swipe-away rate and subs per Short rather than raw views (vidIQ, Shorts for brands
+  https://vidiq.com/blog/post/youtube-shorts-for-brands/ ). Titles/CTR matter little in the Shorts feed (vendor claim, unverified).
+- Our own data (strategy.md wins): the drop starts at 5-7 s on every curve whatever the script says there, and
+  hooks that name a famous person/brand in line 1 (#25 Brad Pitt) beat hooks that hide it (#27 "a game from 2018").
+
 ## Still unknown (needs our own data)
 - Which hook pattern works for our audience (15 Shorts with data: no clear winner yet, nobody_talking_about worst on views); best length (35–40 s vs ~50 s test, 2 Shorts per arm so far); ANSWERED 2026-11-30 voice: bm_george 1.18 (5 Shorts, mean 61% retention vs 38% for am_puck 1.3); Asia-angle vs global (13 of 16 were Asia-angle, too few global to compare); post time.
 - SOLVED 2026-11-24: per-video stats and retention curves now come from pipeline/yt_analytics.py (YouTube Analytics API). "Engaged views ÷ views" is our stand-in for viewed-vs-swiped.
@@ -66,6 +81,7 @@ The weekly task refreshes this file. Last updated: 2026-11-23 (research only; st
 - ANSWERED 2026-11-24: our curves drop hardest at ~5–11 s, earlier than the ~16 s study figure (see strategy.md).
 
 ## Changelog
+- 2026-12-07: research update (on-screen open loop / pattern interrupt, unverified numbers; warning against unanswered teases; news freshness; metrics to track). Added our finding that the 5-7 s drop persists after the script fix.
 - 2026-11-30: added research update (seed-audience testing, Metricool traffic split, 0-3 s hook / 3-5 s promise structure, Shorts Series, subscriber-conversion benchmarks marked unverified). Voice question answered from our own data.
 - 2026-11-23: corrected the Metricool study line (the -37% is long-form; Shorts watch time per view fell to ~16 s); added mute-proof hooks, curiosity-gap/counter-claim note (unverified numbers), 15–35 s testing advice, vendor-claimed signals (loops/swipes/shares, unverified), list of 2026 recommendation changes. Still no per-video data from our channel.
 - 2026-11-20: added Oct 2026 originality update (confirmed), freshness claim (unconfirmed), Metricool 2026 study, Adobe length survey, note that Shorts watch time doesn't count toward long-form hours, and "compare to own baseline, not vendor benchmarks". Length section now points to the live 35–40 s vs ~50 s test. Still no per-video data from our channel.
