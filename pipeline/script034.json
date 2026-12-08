@@ -1,0 +1,347 @@
+[
+ {
+  "text": "Christopher Nolan didn't get nominated for writing his movie... but he did for writing a song!",
+  "chunks": [
+   [
+    "CHRISTOPHER NOLAN",
+    3
+   ],
+   [
+    "DIDN'T GET",
+    2
+   ],
+   [
+    "NOMINATED",
+    3
+   ],
+   [
+    "FOR WRITING",
+    2
+   ],
+   [
+    "HIS MOVIE...",
+    3
+   ],
+   [
+    "BUT HE DID",
+    3
+   ],
+   [
+    "FOR WRITING",
+    2
+   ],
+   [
+    "A SONG!",
+    4
+   ]
+  ]
+ },
+ {
+  "text": "And get this... that song is up against Taylor Swift!",
+  "chunks": [
+   [
+    "AND GET THIS...",
+    4
+   ],
+   [
+    "THAT SONG",
+    2
+   ],
+   [
+    "IS UP AGAINST",
+    2
+   ],
+   [
+    "TAYLOR SWIFT!",
+    4
+   ]
+  ],
+  "pause": 0.15
+ },
+ {
+  "text": "His movie, The Odyssey, leads the entire Golden Globes with 9 nominations.",
+  "chunks": [
+   [
+    "HIS MOVIE,",
+    2
+   ],
+   [
+    "THE ODYSSEY,",
+    4
+   ],
+   [
+    "LEADS THE ENTIRE",
+    2
+   ],
+   [
+    "GOLDEN GLOBES",
+    3
+   ],
+   [
+    "WITH 9",
+    4
+   ],
+   [
+    "NOMINATIONS.",
+    3
+   ]
+  ],
+  "pause": 0.2
+ },
+ {
+  "text": "That includes Best Drama, Best Director, and acting nods for Matt Damon and Anne Hathaway.",
+  "chunks": [
+   [
+    "THAT INCLUDES",
+    2
+   ],
+   [
+    "BEST DRAMA,",
+    3
+   ],
+   [
+    "BEST DIRECTOR,",
+    3
+   ],
+   [
+    "AND ACTING NODS",
+    2
+   ],
+   [
+    "FOR MATT DAMON",
+    3
+   ],
+   [
+    "AND ANNE",
+    2
+   ],
+   [
+    "HATHAWAY.",
+    3
+   ]
+  ],
+  "pause": 0.2
+ },
+ {
+  "text": "But no screenplay nod for Nolan, and Tom Holland got shut out too.",
+  "chunks": [
+   [
+    "BUT NO",
+    2
+   ],
+   [
+    "SCREENPLAY NOD",
+    3
+   ],
+   [
+    "FOR NOLAN,",
+    3
+   ],
+   [
+    "AND TOM HOLLAND",
+    3
+   ],
+   [
+    "GOT SHUT OUT",
+    3
+   ],
+   [
+    "TOO.",
+    2
+   ]
+  ],
+  "pause": 0.2
+ },
+ {
+  "text": "The song is called When I'm Home, and Nolan is credited on the lyrics with James Blake, Ludwig Goransson and Travis Scott.",
+  "chunks": [
+   [
+    "THE SONG",
+    2
+   ],
+   [
+    "IS CALLED",
+    2
+   ],
+   [
+    "WHEN I'M HOME,",
+    4
+   ],
+   [
+    "AND NOLAN",
+    2
+   ],
+   [
+    "IS CREDITED",
+    2
+   ],
+   [
+    "ON THE LYRICS",
+    3
+   ],
+   [
+    "WITH JAMES BLAKE,",
+    3
+   ],
+   [
+    "LUDWIG GÖRANSSON",
+    3
+   ],
+   [
+    "AND TRAVIS SCOTT.",
+    4
+   ]
+  ],
+  "pause": 0.2
+ },
+ {
+  "text": "Yep, Travis Scott plays a bard in the movie, and his lines reportedly helped shape the song.",
+  "chunks": [
+   [
+    "YEP,",
+    2
+   ],
+   [
+    "TRAVIS SCOTT",
+    3
+   ],
+   [
+    "PLAYS A BARD",
+    3
+   ],
+   [
+    "IN THE MOVIE,",
+    2
+   ],
+   [
+    "AND HIS LINES",
+    2
+   ],
+   [
+    "REPORTEDLY",
+    3
+   ],
+   [
+    "HELPED SHAPE",
+    2
+   ],
+   [
+    "THE SONG.",
+    3
+   ]
+  ],
+  "pause": 0.2
+ },
+ {
+  "text": "The competition? Taylor Swift and Jack Antonoff, with I Knew It, I Knew You, from Toy Story 5.",
+  "chunks": [
+   [
+    "THE COMPETITION?",
+    3
+   ],
+   [
+    "TAYLOR SWIFT",
+    3
+   ],
+   [
+    "AND JACK ANTONOFF,",
+    3
+   ],
+   [
+    "WITH I KNEW IT,",
+    3
+   ],
+   [
+    "I KNEW YOU,",
+    3
+   ],
+   [
+    "FROM",
+    1
+   ],
+   [
+    "TOY STORY 5.",
+    4
+   ]
+  ],
+  "pause": 0.2
+ },
+ {
+  "text": "A movie director beating Taylor Swift at songwriting? That would be lowkey iconic, no cap.",
+  "chunks": [
+   [
+    "A MOVIE DIRECTOR",
+    2
+   ],
+   [
+    "BEATING",
+    2
+   ],
+   [
+    "TAYLOR SWIFT",
+    3
+   ],
+   [
+    "AT SONGWRITING?",
+    3
+   ],
+   [
+    "THAT WOULD BE",
+    2
+   ],
+   [
+    "LOWKEY",
+    3
+   ],
+   [
+    "ICONIC,",
+    3
+   ],
+   [
+    "NO CAP.",
+    3
+   ]
+  ],
+  "pause": 0.2
+ },
+ {
+  "text": "So who takes it: Nolan or Taylor?",
+  "chunks": [
+   [
+    "SO WHO",
+    2
+   ],
+   [
+    "TAKES IT:",
+    2
+   ],
+   [
+    "NOLAN",
+    3
+   ],
+   [
+    "OR TAYLOR?",
+    3
+   ]
+  ],
+  "pause": 0.2
+ },
+ {
+  "text": "Full breakdown in Sunday's recap.",
+  "chunks": [
+   [
+    "FULL BREAKDOWN",
+    4
+   ],
+   [
+    "IN SUNDAY'S",
+    3
+   ],
+   [
+    "RECAP.",
+    2
+   ]
+  ],
+  "pause": 0.2
+ }
+]
