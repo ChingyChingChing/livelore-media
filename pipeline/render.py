@@ -2,6 +2,7 @@
 Usage: python3 render.py OUT.mp4 [start_s end_s]   (optional range for quick previews)
 All visuals are drawn here (shapes + Inter / Noto Color Emoji fonts). No footage, stills, logos or music.
 """
+import os
 import math, random, subprocess, sys
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
@@ -533,3 +534,14 @@ if __name__ == "__main__":
             print(f"frame {i}/{n}", file=sys.stderr)
     p.stdin.close()
     sys.exit(p.wait())
+
+
+# ---------- 3D layers from blender3d.py ----------
+def load_seq(folder):
+    """Frames rendered by `blender3d.py hook FOLDER ...` (transparent PNGs), in order."""
+    return [Image.open(os.path.join(folder, f)).convert("RGBA") for f in sorted(os.listdir(folder)) if f.endswith(".png")]
+
+def paste_seq(canvas, frames, lt, cx, cy, scale=1.5):
+    """Paste the 3D clip frame for local time lt (holds the last frame after the clip ends)."""
+    if frames and lt >= 0:
+        paste_center(canvas, frames[min(int(lt * FPS), len(frames) - 1)], cx, cy, scale=scale)
