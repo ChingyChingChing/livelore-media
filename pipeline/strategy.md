@@ -116,7 +116,7 @@ Recent runs drifted: 12 of the last 14 Shorts were logged Asia-angle and 2 of th
   lofi 4 Shorts median 48.5%, none 2 Shorts median 47.5%. Decide at the 2026-12-14 review.
 
 ## Post time
-- 07:00 Asia/Hong_Kong daily. Allowed range for changes: 06:00-22:00 HKT, one daily slot.
+- Two slots a day (owner, 2026-12-09): 07:00 and 19:00 Asia/Hong_Kong. Allowed range for changes: 06:00-22:00 HKT, two slots at least 8 hours apart. Analytics compares morning vs evening.
 
 ## Publishing check (not a strategy change)
 - 2026-11-30: Short 23 FAILED to publish. Metricool status ERROR: "You have reached your Metricool account limit."
@@ -158,3 +158,4 @@ Recent runs drifted: 12 of the last 14 Shorts were logged Asia-angle and 2 of th
   1,103 views, ~276/day vs ~367/day the week before); subs 2 -> 4. Added a note to keep hooks mute-proof (already
   our practice) and a publishing check after finding Short 6 never published.
 - 2026-11-27 (owner): worldwide focus restored: per-7-day quota of 4+ global, max 3 Asia-angle, max 1 Hong Kong; Trends US first, HK last. Reason: 12/14 recent Shorts were Asia-angle; global big-name stories got the most views.
+- 2026-12-09 (owner): two Shorts a day (07:00 + 19:00 HKT), cross-posted to YouTube, TikTok and Facebook; analytics now runs Mon + Thu.
