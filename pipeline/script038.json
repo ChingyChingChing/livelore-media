@@ -1,0 +1,227 @@
+[
+ {
+  "text": "How is Richard Madden's new Netflix show number 1, with Rotten Tomatoes scores in the 20s?",
+  "chunks": [
+   [
+    "RICHARD MADDEN'S",
+    4
+   ],
+   [
+    "NEW NETFLIX SHOW",
+    4
+   ],
+   [
+    "IS NUMBER 1?",
+    3
+   ],
+   [
+    "WITH ROTTEN TOMATOES",
+    2
+   ],
+   [
+    "SCORES IN THE 20s?",
+    4
+   ]
+  ]
+ },
+ {
+  "text": "And get this... it hit number 1 in 74 countries in its first week!",
+  "chunks": [
+   [
+    "AND GET THIS...",
+    3
+   ],
+   [
+    "IT HIT NUMBER 1",
+    3
+   ],
+   [
+    "IN 74 COUNTRIES",
+    3
+   ],
+   [
+    "IN ITS",
+    2
+   ],
+   [
+    "FIRST WEEK!",
+    2
+   ]
+  ],
+  "pause": 0.15
+ },
+ {
+  "text": "The show is Trinity, a 7 episode thriller from the creator of Bodyguard.",
+  "chunks": [
+   [
+    "THE SHOW",
+    2
+   ],
+   [
+    "IS TRINITY,",
+    2
+   ],
+   [
+    "A 7 EPISODE",
+    2
+   ],
+   [
+    "THRILLER",
+    2
+   ],
+   [
+    "FROM THE CREATOR",
+    4
+   ],
+   [
+    "OF BODYGUARD.",
+    3
+   ]
+  ],
+  "pause": 0.2
+ },
+ {
+  "text": "Critics were not having it, and fans scored it even lower.",
+  "chunks": [
+   [
+    "CRITICS WERE",
+    3
+   ],
+   [
+    "NOT HAVING IT,",
+    3
+   ],
+   [
+    "AND FANS",
+    2
+   ],
+   [
+    "SCORED IT",
+    2
+   ],
+   [
+    "EVEN LOWER.",
+    2
+   ]
+  ],
+  "pause": 0.2
+ },
+ {
+  "text": "It's reportedly the worst reviewed show of Madden's career.",
+  "chunks": [
+   [
+    "IT'S REPORTEDLY",
+    3
+   ],
+   [
+    "THE WORST",
+    2
+   ],
+   [
+    "REVIEWED SHOW",
+    3
+   ],
+   [
+    "OF MADDEN'S",
+    2
+   ],
+   [
+    "CAREER.",
+    2
+   ]
+  ],
+  "pause": 0.2
+ },
+ {
+  "text": "But Netflix says it pulled 13.5 million views and almost 60 million hours in week 1.",
+  "chunks": [
+   [
+    "BUT NETFLIX SAYS",
+    4
+   ],
+   [
+    "IT PULLED",
+    2
+   ],
+   [
+    "13.5 MILLION VIEWS",
+    4
+   ],
+   [
+    "AND ALMOST",
+    2
+   ],
+   [
+    "60 MILLION HOURS",
+    4
+   ],
+   [
+    "IN WEEK 1.",
+    2
+   ]
+  ],
+  "pause": 0.2
+ },
+ {
+  "text": "Hate watch or real hit? Either way, Netflix is eating.",
+  "chunks": [
+   [
+    "HATE WATCH",
+    2
+   ],
+   [
+    "OR REAL HIT?",
+    3
+   ],
+   [
+    "EITHER WAY,",
+    2
+   ],
+   [
+    "NETFLIX",
+    2
+   ],
+   [
+    "IS EATING.",
+    2
+   ]
+  ],
+  "pause": 0.2
+ },
+ {
+  "text": "Would you binge a show the critics hated?",
+  "chunks": [
+   [
+    "WOULD YOU",
+    2
+   ],
+   [
+    "BINGE A SHOW",
+    3
+   ],
+   [
+    "THE CRITICS",
+    2
+   ],
+   [
+    "HATED?",
+    2
+   ]
+  ],
+  "pause": 0.2
+ },
+ {
+  "text": "Full breakdown in Sunday's recap.",
+  "chunks": [
+   [
+    "FULL BREAKDOWN",
+    3
+   ],
+   [
+    "IN SUNDAY'S RECAP.",
+    4
+   ]
+  ],
+  "pause": 0.2
+ }
+]
