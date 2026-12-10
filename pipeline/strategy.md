@@ -10,9 +10,29 @@ the task instructions (2-source fact checks, no criminal-allegation stories, ori
 Data source: python3 pipeline/yt_analytics.py (YouTube Analytics API: per-video views, engaged views, avg view
 duration, retention curves). Metricool stats are no longer needed.
 
-Last updated: 2026-12-07 (weekly review; YouTube data runs to Dec 4, ~2-3 days lag; 25 Shorts with data, #28 only 1 day)
+Last updated: 2026-12-10 (Thursday review; YouTube data runs to Dec 7, ~2-3 days lag; #31 has 1 day, #32-#33 none yet)
 
-## What our data says (YouTube Analytics, pulled 2026-12-07, data to Dec 4)
+## Latest numbers (Thursday review 2026-12-10, YouTube data to Dec 7)
+- Channel: Dec 1-7 had 3,397 views (+36% on Nov 24-30, 2,499), engaged 46%, watch time 741 min. Dec 5-7 alone
+  1,742 views (~580/day, best 3 days yet, mostly #29). Subs still 6 (+1 in 7 days). Lifetime ~13,100 views (API).
+- Best: #29 Spotify Wrapped / Djo (36 s, direct_question, lofi): 1,099 views, 52% stayed, 52% retention.
+  One huge brand (Spotify Wrapped) + a twist in line 1 ("came out in 2022") + "And get this..." second fact.
+- Worst: #30 PlayStation / Guinness (52 s, surprising_number, lofi): 13 views, 6 engaged. YouTube barely tested it
+  (no curve). Likely the "more consoles than the US + Japan have people" stat confused viewers in the first
+  second, or a distribution miss. One Short: no rule, but keep line-1 numbers instantly readable.
+- Every curve (#24-#31) drops hardest at 4.5-5.5 s, on sentence 2, right at the hard scene change. 3-11 s loss:
+  #29 36 pts and #31 28 pts (both sentence 2 = "And get this..." + a concrete second fact) vs 40-62 pts on
+  #24-#28. Tease bar (#34+) has no data yet.
+- Length test DECIDED (5 Shorts per arm): short arm (#21 #25 #27 #29 #31) median 52% retention, 422 views, 45%
+  stayed; long arm (#22 #24 #26 #28 #30) median ~47% retention (excl. #26/#28, whose >100% figures are loop
+  noise), 378 views, 46% stayed. 2 of the top 3 Shorts are short. Winner: 35-40 s (small edge, see Length).
+- Music test: lofi 6 Shorts (median views ~700, retention ~49%) vs none 4 Shorts (median 374, ~52%). Mixed, and
+  the none arm needs #32. Decide 2026-12-14 as planned.
+- Cross-posting: #33 was the first Short on TikTok / Facebook / Instagram (07:00 today). No platform numbers yet;
+  pipeline/platform_log.csv holds the URLs. Morning vs evening: #36 (19:00 today) is the first evening Short.
+- Projection: ~485/day (Dec 1-7) = ~44,000 Shorts views per 90 days (0.4% of the 10M YPP target), ~1 sub/week.
+
+## What our data said (YouTube Analytics, pulled 2026-12-07, data to Dec 4)
 - Channel: Nov 28-Dec 4 had 2,693 views (~385/day), DOWN 23% on Nov 21-27 (3,485). Engaged views 1,171 (43%, up
   from 38%). Watch time 593 min (-4%). Subs +1 (6 total). 28-day total 11,351 views.
 - Fresher public counts (not lagged): #29 Spotify Wrapped already 1,099 views, #25 Cliff Booth 972, #22 981.
@@ -72,6 +92,8 @@ Recent runs drifted: 12 of the last 14 Shorts were logged Asia-angle and 2 of th
   explainer starts.
 - Run `python3 hook_check.py scriptNNN.json HOOK_TYPE` after writing the script and before voice.py. Fix every
   WARN. (It flags #14, #19, #20, #22 and #25 openings; it passes #23 and #24.)
+- Sentence 2 (soft rule, 2026-12-10): open with "And get this..." + a concrete second fact, as on #29 and #31
+  (3-11 s loss 36 and 28 pts vs 40-62 on #24-#28). Only 2 Shorts of evidence: a default, not a ban on others.
 - No empty teases. Every tension line must carry a concrete fact. "But not how you think!" (#27) lost 25 pts in 2 s.
 - The render keeps the hard scene change at ~5 s (new colour/scene, gold pill, punch-in).
 
@@ -89,10 +111,11 @@ Recent runs drifted: 12 of the last 14 Shorts were logged Asia-angle and 2 of th
 - Check one still at ~6 s and one at ~15 s before uploading (bar readable, not covering the bug or scene text).
 
 ## Length
-- TEST (from Short 17, keep running until ~5 Shorts per arm on bm_george; 3 per arm with data on 2026-12-07,
-  decide at the 2026-12-14 review): odd-numbered Shorts ~35-40 s of
-  narration, even-numbered ~48-52 s. Hard limit 58 s. Log the real length_s. Judge by retention % AND average view
-  seconds (short arm so far 12 s / 31 s, long arm 24 s / 24 s).
+- DECIDED 2026-12-10: every Short is ~35-40 s of narration (hard limit 45 s). The 17-#31 parity test (odd ~35-40 s,
+  even ~48-52 s) ended with 5 Shorts per arm: short arm median 52% retention / 422 views vs long arm ~47% / 378;
+  #29 (36 s) and #25 (39 s) are 2 of our top 3. Small edge, so the 2026-12-14+ reviews re-check: if 35-40 s Shorts
+  fall below the old long-arm median (378 views, 47%) over the next ~8, reopen the test.
+  Shorts already made (#34, #36 long) stay as they are. Log the real length_s.
 - For a ~35-40 s Short: one hook line, 3-4 fact beats, one payoff, one short CTA. Cut context, not facts or sourcing.
 
 ## Tone
@@ -102,12 +125,17 @@ Recent runs drifted: 12 of the last 14 Shorts were logged Asia-angle and 2 of th
 - The weekly analytics task must not remove this without the owner's say.
 
 ## Voice
-- bm_george, LANG en-gb, speed 1.18, energetic FX as usual. CONFIRMED WINNER 2026-11-30: 61% mean retention over
-  5 Shorts vs 38% for am_puck 1.3. No voice test this week (two tests already running).
+- bm_george, LANG en-gb, speed per the test below (1.18 or 1.26), energetic FX as usual. CONFIRMED WINNER 2026-11-30: 61% mean retention over
+  5 Shorts vs 38% for am_puck 1.3. Speed is under test (see Voice speed); voice itself is fixed.
 
 ## Voice speed
-- 1.18. Allowed band 1.10-1.32; the weekly task picks within it by data only.
-- Hit the length target by adding or cutting a sentence, not by changing speed.
+- TEST from Short 38 (new 2026-12-10): ODD-numbered Shorts speed 1.26, EVEN-numbered 1.18 (bm_george, en-gb either
+  way). Log the speed column. Why: on every curve (#24-#31) the steepest drop is at 4.5-5.5 s, during sentence 2;
+  a faster read gets to the second fact and the payoff sooner. Judge by the 3-11 s loss, retention % and stayed %
+  at ~5 Shorts per arm. Parity crosses the music test (mod 4) evenly, so both stay fair.
+- Allowed band 1.10-1.32; the weekly task picks within it by data only.
+- Hit the length target by adding or cutting a sentence, not by changing speed (a 1.26 Short needs ~1 more
+  sentence to reach 35-40 s).
 
 ## Music
 - TEST from Short 21 (keep running): original lofi from music.py under the voice on Shorts where (number mod 4) is
@@ -126,6 +154,11 @@ Recent runs drifted: 12 of the last 14 Shorts were logged Asia-angle and 2 of th
   Short 18 went live late, on Nov 29.
 
 ## Changelog
+- 2026-12-10: Thursday review (YouTube data to Dec 7). Views Dec 1-7 3,397 (+36% w/w); subs 6 (+1/7 days).
+  (1) Length test closed: 35-40 s wins (52% vs ~47% retention, 422 vs 378 median views, 5 per arm). (2) New speed
+  test from #38: odd 1.26 vs even 1.18, because every curve drops hardest at 4.5-5.5 s. (3) Soft rule: sentence 2
+  = "And get this..." + concrete fact (#29/#31 lost 28-36 pts at 3-11 s vs 40-62). (4) platform_log.csv started;
+  no TikTok/FB/IG numbers yet (#33 first cross-post today). Music test, tease bar, slots, render/music code unchanged.
 - 2026-12-07: weekly review (data to Dec 4). Views -23% week on week (2,693 vs 3,485); engaged share up 38% -> 43%;
   subs 5 -> 6. (1) NEW tease bar in render.py (r.TEASE) as house style from #34, because the 3-11 s loss did not
   shrink after the script rule (#24-#27: 40-56 pts vs ~40 before). Previewed on #33 stills before commit.
