@@ -1,0 +1,261 @@
+[
+ {
+  "text": "NBC's 100th birthday had Seinfeld and Cheers, but not one Friends star showed up.",
+  "chunks": [
+   [
+    "NBC'S 100TH",
+    3
+   ],
+   [
+    "BIRTHDAY HAD",
+    3
+   ],
+   [
+    "SEINFELD",
+    2
+   ],
+   [
+    "AND CHEERS,",
+    2
+   ],
+   [
+    "BUT NOT ONE",
+    3
+   ],
+   [
+    "FRIENDS STAR",
+    3
+   ],
+   [
+    "SHOWED UP.",
+    2
+   ]
+  ]
+ },
+ {
+  "text": "And get this... the Friends tribute was a singer on a fake Central Perk couch.",
+  "chunks": [
+   [
+    "AND GET THIS...",
+    3
+   ],
+   [
+    "THE FRIENDS",
+    2
+   ],
+   [
+    "TRIBUTE WAS",
+    3
+   ],
+   [
+    "A SINGER",
+    2
+   ],
+   [
+    "ON A FAKE",
+    2
+   ],
+   [
+    "CENTRAL PERK",
+    3
+   ],
+   [
+    "COUCH.",
+    2
+   ]
+  ],
+  "pause": 0.15
+ },
+ {
+  "text": "Some fans said it felt like a memorial.",
+  "chunks": [
+   [
+    "SOME FANS SAID",
+    3
+   ],
+   [
+    "IT FELT LIKE",
+    3
+   ],
+   [
+    "A MEMORIAL.",
+    3
+   ]
+  ],
+  "pause": 0.2
+ },
+ {
+  "text": "Page Six reports the five stars refused to reunite without Matthew Perry.",
+  "chunks": [
+   [
+    "PAGE SIX",
+    2
+   ],
+   [
+    "REPORTS",
+    2
+   ],
+   [
+    "THE 5 STARS",
+    3
+   ],
+   [
+    "REFUSED",
+    2
+   ],
+   [
+    "TO REUNITE",
+    3
+   ],
+   [
+    "WITHOUT",
+    2
+   ],
+   [
+    "MATTHEW PERRY.",
+    3
+   ]
+  ],
+  "pause": 0.2
+ },
+ {
+  "text": "Brandi Carlile sang I'll Be There for You, with photos of the cast, Perry included.",
+  "chunks": [
+   [
+    "BRANDI CARLILE",
+    3
+   ],
+   [
+    "SANG I'LL BE",
+    3
+   ],
+   [
+    "THERE FOR YOU,",
+    3
+   ],
+   [
+    "WITH PHOTOS",
+    2
+   ],
+   [
+    "OF THE CAST,",
+    3
+   ],
+   [
+    "PERRY INCLUDED.",
+    3
+   ]
+  ],
+  "pause": 0.2
+ },
+ {
+  "text": "Meanwhile, the casts of The Office and Parks and Rec reunited on stage.",
+  "chunks": [
+   [
+    "MEANWHILE,",
+    2
+   ],
+   [
+    "THE CASTS OF",
+    3
+   ],
+   [
+    "THE OFFICE",
+    2
+   ],
+   [
+    "AND PARKS",
+    2
+   ],
+   [
+    "AND REC",
+    2
+   ],
+   [
+    "REUNITED",
+    2
+   ],
+   [
+    "ON STAGE.",
+    2
+   ]
+  ],
+  "pause": 0.2
+ },
+ {
+  "text": "The last time all six Friends were together was the 2021 reunion.",
+  "chunks": [
+   [
+    "THE LAST TIME",
+    3
+   ],
+   [
+    "ALL 6 FRIENDS",
+    3
+   ],
+   [
+    "WERE TOGETHER",
+    3
+   ],
+   [
+    "WAS THE",
+    1
+   ],
+   [
+    "2021 REUNION.",
+    3
+   ]
+  ],
+  "pause": 0.2
+ },
+ {
+  "text": "Lowkey, that kind of loyalty hits different.",
+  "chunks": [
+   [
+    "LOWKEY,",
+    2
+   ],
+   [
+    "THAT KIND",
+    2
+   ],
+   [
+    "OF LOYALTY",
+    3
+   ],
+   [
+    "HITS DIFFERENT.",
+    3
+   ]
+  ],
+  "pause": 0.2
+ },
+ {
+  "text": "Was skipping it the right call?",
+  "chunks": [
+   [
+    "WAS SKIPPING IT",
+    3
+   ],
+   [
+    "THE RIGHT CALL?",
+    3
+   ]
+  ],
+  "pause": 0.2
+ },
+ {
+  "text": "Full breakdown in Sunday's recap.",
+  "chunks": [
+   [
+    "FULL BREAKDOWN",
+    3
+   ],
+   [
+    "IN SUNDAY'S RECAP.",
+    4
+   ]
+  ],
+  "pause": 0.2
+ }
+]
