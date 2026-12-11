@@ -1,0 +1,22 @@
+[
+ {"text": "Lady Gaga just joined The Witcher, a game series with over 90 million sales!",
+  "chunks": [["LADY GAGA", 3], ["JUST JOINED", 2], ["THE WITCHER,", 3], ["A GAME SERIES", 3], ["WITH 90 MILLION+", 4], ["SALES!", 2]]},
+ {"text": "And get this... her character ends the trailer biting into someone.",
+  "chunks": [["AND GET THIS...", 3], ["HER CHARACTER", 3], ["ENDS THE TRAILER", 3], ["BITING INTO", 3], ["SOMEONE.", 2]], "pause": 0.15},
+ {"text": "Wait, the game isn't even out until 2028!",
+  "chunks": [["WAIT,", 1], ["THE GAME ISN'T", 3], ["EVEN OUT", 2], ["UNTIL 2028!", 3]], "pause": 0.2},
+ {"text": "It all dropped at The Game Awards, and Gaga showed up on stage.",
+  "chunks": [["IT ALL DROPPED", 3], ["AT THE", 1], ["GAME AWARDS,", 3], ["AND GAGA", 2], ["SHOWED UP", 2], ["ON STAGE.", 2]], "pause": 0.2},
+ {"text": "She plays Aurelia Vanderhoff, reportedly the governor of Cintra.",
+  "chunks": [["SHE PLAYS", 2], ["AURELIA", 3], ["VANDERHOFF,", 3], ["REPORTEDLY", 3], ["THE GOVERNOR", 3], ["OF CINTRA.", 2]], "pause": 0.2},
+ {"text": "Ciri is the hero this time, and yes, Geralt is back to guide her.",
+  "chunks": [["CIRI IS", 2], ["THE HERO", 2], ["THIS TIME,", 2], ["AND YES,", 2], ["GERALT IS BACK", 3], ["TO GUIDE HER.", 3]], "pause": 0.2},
+ {"text": "Harry Potter's Matthew Lewis and Vikings star Travis Fimmel join the cast too.",
+  "chunks": [["HARRY POTTER'S", 3], ["MATTHEW LEWIS", 3], ["AND VIKINGS STAR", 3], ["TRAVIS FIMMEL", 3], ["JOIN THE CAST", 3], ["TOO.", 1]], "pause": 0.2},
+ {"text": "Mother Monster playing an actual monster? It's giving perfect casting, no cap.",
+  "chunks": [["MOTHER MONSTER", 3], ["PLAYING AN", 2], ["ACTUAL MONSTER?", 3], ["IT'S GIVING", 2], ["PERFECT CASTING,", 3], ["NO CAP.", 2]], "pause": 0.2},
+ {"text": "Would you play it just for Gaga?",
+  "chunks": [["WOULD YOU", 2], ["PLAY IT", 2], ["JUST FOR GAGA?", 3]], "pause": 0.2},
+ {"text": "Full breakdown in Sunday's recap.",
+  "chunks": [["FULL BREAKDOWN", 3], ["IN SUNDAY'S RECAP.", 4]], "pause": 0.2}
+]
