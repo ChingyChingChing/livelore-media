@@ -74,13 +74,37 @@ The weekly task refreshes this file. Last updated: 2026-12-07 (research + our ow
 - Our own data (strategy.md wins): the drop starts at 5-7 s on every curve whatever the script says there, and
   hooks that name a famous person/brand in line 1 (#25 Brad Pitt) beat hooks that hide it (#27 "a game from 2018").
 
+## Research update 2026-12-14 (vendor and creator blogs again; nothing official or new from YouTube)
+- YouTube Shorts: guides still name the swipe-away in the first 2-3 s as the first filter; some claim ranking moved
+  to "watch time per impression" (unverified, no YouTube source). Retention targets quoted: ~50% for 30-60 s
+  Shorts (unverified). Our own baseline (median ~47-52%) already sits there, so our gap is views per Short, not
+  retention. Sources: vidIQ Shorts algorithm 2026 https://vidiq.com/blog/post/youtube-shorts-algorithm/ ;
+  Socialync https://www.socialync.io/blog/youtube-shorts-algorithm-2026.md (vendor, unverified).
+- TikTok: new-account advice is consistent: 15-45 s, 1-3 posts a day, judge after 20-30 videos, first 3 s decide
+  (the "71% decide in 3 s" stat is second-hand, unverified). Claim that TikTok tests new videos with followers first
+  is unverified. Our TikTok is 8 videos old: too early to judge; keep cross-posting both slots.
+  Sources: Buffer https://buffer.com/resources/how-to-get-followers-on-tiktok/ ; Socialync
+  https://www.socialync.io/blog/tiktok-algorithm-tips-new-accounts-2026 (vendor).
+- Instagram Reels: confirmed direction (Mosseri, reported by PetaPixel Apr 2026 and TechCrunch): accounts that
+  mostly repost others' content are not recommended to non-followers; when identical content exists, only the
+  original is recommended. Our Reels are original renders, and IG sees them as originals (we post the same file
+  to IG and Facebook; both are Meta, unclear if that counts as duplicate - unverified). Ranking signals most cited:
+  watch time, likes per reach, sends per reach (vendor, unverified). Nothing found on skip rate benchmarks.
+  Sources: PetaPixel https://petapixel.com/2026/04/30/new-instagram-policies-target-reposted-content/ ;
+  SocialPilot https://www.socialpilot.co/blog/instagram-reels-algorithm (vendor).
+- Our own first cross-platform read (Dec 10-13): same Short, very different results. YouTube and TikTok both reward
+  big franchises (Spider-Man ~1,150-1,210 on each); TikTok also liked the Nolan/Taylor Swift awards Short (859) that
+  YouTube buried (104). Facebook gives every reel ~200 views but ~3 s average watch. Instagram skip rate 49-66%.
+
 ## Still unknown (needs our own data)
+- ANSWERED 2026-12-14 music: lofi gave no lift (16 Shorts); dropped.
 - Which hook pattern works for our audience (15 Shorts with data: no clear winner yet, nobody_talking_about worst on views); best length (35–40 s vs ~50 s test, 2 Shorts per arm so far); ANSWERED 2026-11-30 voice: bm_george 1.18 (5 Shorts, mean 61% retention vs 38% for am_puck 1.3); Asia-angle vs global (13 of 16 were Asia-angle, too few global to compare); post time.
 - SOLVED 2026-11-24: per-video stats and retention curves now come from pipeline/yt_analytics.py (YouTube Analytics API). "Engaged views ÷ views" is our stand-in for viewed-vs-swiped.
 - Whether the "fresh over evergreen" Shorts change is real (unconfirmed).
 - ANSWERED 2026-11-24: our curves drop hardest at ~5–11 s, earlier than the ~16 s study figure (see strategy.md).
 
 ## Changelog
+- 2026-12-14: research update (Shorts swipe-vs-watch-time claims, TikTok new-account advice, Instagram originality rule confirmed; vendor numbers marked unverified) plus first cross-platform findings from our data. Music question answered (no lift from lofi).
 - 2026-12-07: research update (on-screen open loop / pattern interrupt, unverified numbers; warning against unanswered teases; news freshness; metrics to track). Added our finding that the 5-7 s drop persists after the script fix.
 - 2026-11-30: added research update (seed-audience testing, Metricool traffic split, 0-3 s hook / 3-5 s promise structure, Shorts Series, subscriber-conversion benchmarks marked unverified). Voice question answered from our own data.
 - 2026-11-23: corrected the Metricool study line (the -37% is long-form; Shorts watch time per view fell to ~16 s); added mute-proof hooks, curiosity-gap/counter-claim note (unverified numbers), 15–35 s testing advice, vendor-claimed signals (loops/swipes/shares, unverified), list of 2026 recommendation changes. Still no per-video data from our channel.

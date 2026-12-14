@@ -10,9 +10,33 @@ the task instructions (2-source fact checks, no criminal-allegation stories, ori
 Data source: python3 pipeline/yt_analytics.py (YouTube Analytics API: per-video views, engaged views, avg view
 duration, retention curves). Metricool stats are no longer needed.
 
-Last updated: 2026-12-10 (Thursday review; YouTube data runs to Dec 7, ~2-3 days lag; #31 has 1 day, #32-#33 none yet)
+Last updated: 2026-12-14 (Monday review; YouTube channel data runs to Dec 11, per-video to ~Dec 12, ~2-3 days lag;
+#38-#41 have no per-video data yet). TikTok / Facebook / Instagram numbers come from Metricool brand 7924744 and
+are saved in platform_log.csv.
 
-## Latest numbers (Thursday review 2026-12-10, YouTube data to Dec 7)
+## Latest numbers (Monday review 2026-12-14, YouTube data to Dec 11)
+- YouTube: Dec 8-11 had 3,878 views (Dec 10 1,271, Dec 11 2,486 = best day ever, first full two-a-day days).
+  Dec 5-11 5,619 views (~800/day). Public lifetime 19,317 (was ~13,100 on Dec 10). Subs 7 (+1 since Dec 10).
+- TikTok (new account, 8 videos Dec 10-13): 4,073 views, 3 followers. Facebook: 1,745 views, ~200 per reel
+  whatever the topic, but avg watch only ~3 s. Instagram: 644 views, 0 followers gained; 3 of 7 reels show 0 views.
+- Best: #35 Spider-Man trailer record (39 s, direct_question, 1.18, no music, morning): YouTube 1,210 views, 56%
+  stayed, 1 sub; TikTok 1,152; Instagram lowest skip rate (49%). Huge franchise + record number vs a famous rival.
+  #36 BTS (1,176, 46% stayed, 56% retention) and #37 Harry Potter / Peeves (1,140, 55% stayed) close behind.
+- Worst: #34 Nolan Golden Globes (52 s, contradiction, lofi): YouTube 104 views, 10% stayed (lowest ever), drop
+  starts inside sentence 1 ("Nolan didn't get nominated for writing..."): the award-category twist needs thinking.
+  Same Short got 859 on TikTok, so the topic is fine; the YouTube opener was not. #33 Brad Bird / Ray Gunn: 123.
+- Curves: the steepest drop is still at 4.5-5.5 s on 11 of 12 curves (#24-#37), at the first cut into sentence 2.
+  Tease bar (#34-#37) 3-11 s loss 60, 53, 36, 37 (median 45) vs #24-#33 median 43: no gain yet. Keep to ~7.
+- Slots (YouTube, Shorts with 2+ days of data): evening #36 1,176 / #37 1,140 vs morning #33 123 / #34 104 /
+  #35 1,210. Public counts for younger ones: evening #38 401, #40 289; morning #39 345, #41 64 (12 h). Topic
+  strength explains most of it. No change yet; re-check Thursday with ~5 per slot.
+- Hooks (#21-#37 with data): contradiction median 686 views (6), direct_question 673 (4), surprising_number 273
+  (6). Not dropping it yet, but a surprising_number hook must name the franchise first (#35, #36 did).
+- Projection: ~800/day = ~72,000 Shorts views per 90 days (0.7% of 10M); if the two-a-day pace of Dec 10-11
+  (~1,900/day) holds, ~170,000 (1.7%). Subs ~1-2/week. YPP via Shorts is still far off; TikTok is now adding
+  as many views per Short as YouTube on the big-franchise stories.
+
+## Previous numbers (Thursday review 2026-12-10, YouTube data to Dec 7)
 - Channel: Dec 1-7 had 3,397 views (+36% on Nov 24-30, 2,499), engaged 46%, watch time 741 min. Dec 5-7 alone
   1,742 views (~580/day, best 3 days yet, mostly #29). Subs still 6 (+1 in 7 days). Lifetime ~13,100 views (API).
 - Best: #29 Spotify Wrapped / Djo (36 s, direct_question, lofi): 1,099 views, 52% stayed, 52% retention.
@@ -32,29 +56,6 @@ Last updated: 2026-12-10 (Thursday review; YouTube data runs to Dec 7, ~2-3 days
   pipeline/platform_log.csv holds the URLs. Morning vs evening: #36 (19:00 today) is the first evening Short.
 - Projection: ~485/day (Dec 1-7) = ~44,000 Shorts views per 90 days (0.4% of the 10M YPP target), ~1 sub/week.
 
-## What our data said (YouTube Analytics, pulled 2026-12-07, data to Dec 4)
-- Channel: Nov 28-Dec 4 had 2,693 views (~385/day), DOWN 23% on Nov 21-27 (3,485). Engaged views 1,171 (43%, up
-  from 38%). Watch time 593 min (-4%). Subs +1 (6 total). 28-day total 11,351 views.
-- Fresher public counts (not lagged): #29 Spotify Wrapped already 1,099 views, #25 Cliff Booth 972, #22 981.
-- Best (with full data): #25 Brad Pitt / Cliff Booth (39 s, contradiction, lofi): 966 views, 46% stayed, 51%
-  retention. One line, three famous names (Pitt, Tarantino, Fincher) + Netflix + a clear conflict ("2 chains refused").
-- Worst: #27 Red Dead 2 on Steam (40 s, surprising_number, no music): 60 views, 27% stayed, 42% retention. The hook
-  hid the name ("A game from 2018...") behind a niche stat (105,000 Steam players), and sentence 3 "But not how you
-  think!" was an empty tease: -25 pts in 2 s at 9.6 s, the steepest drop of the week.
-  #26 Ella Langley (32% stayed, 238 views): hook said Mariah, but the story was about a singer most viewers don't know.
-- The 5-11 s drop did NOT shrink after the 2026-11-30 script rule. Points lost between 3 s and 11 s: #14-#22 median
-  ~40; #24-#27 (all passed hook_check) 49, 42, 40, 56. The drop starts at 5-7 s whatever sentence is playing
-  (#22 sentence 3 at 6.3 s, #24 sentence 2 at 4.3 s, both drop 5-7 s). So the script rule alone is not enough;
-  this week we add a visual open loop (tease bar, below). The script rule stays.
-- Hooks (bm_george era, #21-#27): contradiction 46-51% retention, 966-980 views (2 Shorts); surprising_number 42-79%,
-  60-447 views (3); direct_question 44%, 238 views (1). Too few to drop any type; contradiction leads on views.
-- Length test: short arm #21 79% / 31 s avg, #25 51% / 20 s, #27 42% / 17 s; long arm #22 46% / 25 s, #24 53% /
-  27 s, #26 44% / 22 s. 3 per arm: no call. Decide next week (#28-#33 will have data).
-- Music test: lofi #21 79, #22 46, #25 51, #26 44 (median 48.5%); none #24 53, #27 42 (median 47.5%). No call.
-- Projection: ~385-500 views/day = ~35,000-45,000 Shorts views per 90 days (YPP needs 10M, we are at ~0.4% of the
-  pace) and ~1 sub/week (YPP needs 1,000). Views come in spikes of ~1,000 on big-name stories; niche stories get
-  60-240. Retention in the first 12 s and big recognisable names are the only levers that have moved anything.
-
 ## Topics
 OWNER INSTRUCTION (2026-11-27): this is a WORLDWIDE pop culture channel. The Asia angle is a flavour, not the default.
 Recent runs drifted: 12 of the last 14 Shorts were logged Asia-angle and 2 of the last 3 were Hong Kong stories.
@@ -73,6 +74,9 @@ Recent runs drifted: 12 of the last 14 Shorts were logged Asia-angle and 2 of th
   PlayStation, GTA). Don't hide it behind "a game", "this movie", "a singer" (#27 hid it: 60 views, 27% stayed).
   If the story's main person is not widely known outside one country (#26 Ella Langley), only pick it when the
   hook can be carried by a name people know AND that name stays central to the story. (new 2026-12-07, 2 Shorts of evidence: soft rule)
+- The franchise or star should BE the story, not a person behind it (soft rule, 2026-12-14): #33 (Incredibles
+  director's new film, 123 views) and #34 (Nolan's song nomination, 104) vs #35 Spider-Man, #36 BTS, #37 Harry
+  Potter (1,140-1,210). Directors, authors and award categories need a famous franchise in the first 3 words.
 - Avoid: stories older than ~3 days unless there is a fresh angle; any topic or franchise covered in the last 21 days.
 
 ## Hooks (first 3 seconds)
@@ -138,10 +142,23 @@ Recent runs drifted: 12 of the last 14 Shorts were logged Asia-angle and 2 of th
   sentence to reach 35-40 s).
 
 ## Music
-- TEST from Short 21 (keep running): original lofi from music.py under the voice on Shorts where (number mod 4) is
-  1 or 2 (21, 22, 25, 26, 29, 30, ...); no music on the others (23, 24, 27, 28, ...). Log the music column.
-  Run: python3 music.py lofi in/vo.wav in/vo.wav after voice.py. Judge by retention %. Data so far (2026-12-07):
-  lofi 4 Shorts median 48.5%, none 2 Shorts median 47.5%. Decide at the 2026-12-14 review.
+- DECIDED 2026-12-14: NO music from Short 46 on (do not run music.py). The mod-4 test (#21-#37) ended with
+  lofi 9 Shorts: median 422 views, 45% stayed, 47% retention; none 7 Shorts: 400 views, 46% stayed, 52%
+  retention (loop figures >100% excluded). Views tie, retention leans none by ~5 pts; TikTok and Instagram tie
+  too (Instagram skip rate lofi 59-62% vs none 49-66%). Log music = none. Already-made #42 and #45 stay as they are.
+- music.py stays in the repo; a later test may try a different style (e.g. a percussive bed under the hook only).
+
+## Opening cut (NEW test from Short 46, 2026-12-14)
+- Why: on 11 of 12 curves (#24-#37) the steepest drop is at 4.5-5.5 s, exactly where the render cuts to a new
+  scene for sentence 2. We don't know if the cut or the words cause it.
+- Arms (by number mod 4, the slot the music test used, so it crosses the odd/even speed test evenly):
+  mod 4 = 1 or 2 (46, 49, 50, 53, 54, ...): CONTINUOUS opening. In renderNNN.py, no scene boundary at ST[1]:
+  sentences 1 and 2 share one scene (same background and main art); sentence 2 still gets its gold callout
+  pill and words, and you may add a slow push-in, but no new background or hard cut. First cut at ST[2].
+  mod 4 = 0 or 3 (47, 48, 51, 52, ...): CUT at ST[1] as now (house style).
+- Log it in shorts_log.csv column open_cut (cut / continuous). Judge on the 3-11 s loss, stayed % and
+  retention % at ~5 Shorts per arm (about Dec 21-24, after the data lag).
+- Check a still at ST[1] + 0.5 s before uploading: on continuous Shorts it must look like the hook scene.
 
 ## Post time
 - Two slots a day (owner, 2026-12-09): 07:00 and 19:00 Asia/Hong_Kong. Allowed range for changes: 06:00-22:00 HKT, two slots at least 8 hours apart. Analytics compares morning vs evening.
@@ -154,6 +171,12 @@ Recent runs drifted: 12 of the last 14 Shorts were logged Asia-angle and 2 of th
   Short 18 went live late, on Nov 29.
 
 ## Changelog
+- 2026-12-14: Monday review (YouTube to Dec 11; TikTok/FB/IG via Metricool to Dec 13). YouTube 3,878 views Dec 8-11
+  (Dec 11 best day ever, 2,486); subs 7. TikTok 4,073 views / 3 followers, Facebook 1,745, Instagram 644.
+  (1) Music test closed: no music from #46 (lofi 47% vs none 52% retention, views tie, 9 vs 7 Shorts).
+  (2) New opening-cut test from #46 (mod 4): continuous scene through sentence 2 vs cut at ST[1], because 11 of 12
+  curves drop hardest at the 4.5-5.5 s cut. (3) Soft topic rule: the franchise/star is the story, not the person
+  behind it (#33/#34 104-123 views vs #35-#37 1,140-1,210). Speed test, tease bar, slots, voice and code unchanged.
 - 2026-12-10: Thursday review (YouTube data to Dec 7). Views Dec 1-7 3,397 (+36% w/w); subs 6 (+1/7 days).
   (1) Length test closed: 35-40 s wins (52% vs ~47% retention, 422 vs 378 median views, 5 per arm). (2) New speed
   test from #38: odd 1.26 vs even 1.18, because every curve drops hardest at 4.5-5.5 s. (3) Soft rule: sentence 2
