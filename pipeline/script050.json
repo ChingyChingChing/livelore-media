@@ -1,0 +1,219 @@
+[
+ {
+  "text": "Japan's word of the year got 45,000 votes, and it's a boy band's name!",
+  "chunks": [
+   [
+    "JAPAN'S WORD",
+    2
+   ],
+   [
+    "OF THE YEAR",
+    2
+   ],
+   [
+    "GOT 45,000 VOTES,",
+    3
+   ],
+   [
+    "AND IT'S A",
+    2
+   ],
+   [
+    "BOY BAND'S NAME!",
+    3
+   ]
+  ]
+ },
+ {
+  "text": "And get this... that band outsold Taylor Swift's Lover worldwide in 2019!",
+  "chunks": [
+   [
+    "AND GET THIS...",
+    3
+   ],
+   [
+    "THAT BAND",
+    2
+   ],
+   [
+    "OUTSOLD",
+    2
+   ],
+   [
+    "TAYLOR SWIFT'S",
+    2
+   ],
+   [
+    "LOVER WORLDWIDE",
+    3
+   ],
+   [
+    "IN 2019!",
+    2
+   ]
+  ]
+ },
+ {
+  "text": "The kanji is arashi, meaning storm, and it won by nearly 3 to 1.",
+  "chunks": [
+   [
+    "THE KANJI",
+    2
+   ],
+   [
+    "IS ARASHI,",
+    2
+   ],
+   [
+    "MEANING STORM,",
+    3
+   ],
+   [
+    "AND IT WON",
+    2
+   ],
+   [
+    "BY NEARLY 3 TO 1.",
+    3
+   ]
+  ]
+ },
+ {
+  "text": "Voters gave two reasons. A year of brutal typhoons and heavy rain...",
+  "chunks": [
+   [
+    "VOTERS GAVE",
+    2
+   ],
+   [
+    "2 REASONS.",
+    2
+   ],
+   [
+    "A YEAR OF",
+    2
+   ],
+   [
+    "BRUTAL TYPHOONS",
+    3
+   ],
+   [
+    "AND HEAVY RAIN...",
+    3
+   ]
+  ]
+ },
+ {
+  "text": "and Arashi, the J-pop group that ended in May after 26 years.",
+  "chunks": [
+   [
+    "AND ARASHI,",
+    2
+   ],
+   [
+    "THE J-POP GROUP",
+    3
+   ],
+   [
+    "THAT ENDED",
+    2
+   ],
+   [
+    "IN MAY",
+    1
+   ],
+   [
+    "AFTER 26 YEARS.",
+    3
+   ]
+  ]
+ },
+ {
+  "text": "Their 2019 hits album sold 3.3 million, the world's best-seller that year.",
+  "chunks": [
+   [
+    "THEIR 2019",
+    2
+   ],
+   [
+    "HITS ALBUM",
+    2
+   ],
+   [
+    "SOLD 3.3 MILLION,",
+    3
+   ],
+   [
+    "THE WORLD'S",
+    2
+   ],
+   [
+    "BEST-SELLER",
+    2
+   ],
+   [
+    "THAT YEAR.",
+    2
+   ]
+  ]
+ },
+ {
+  "text": "Lowkey peak Japan: a weather report and a boy band farewell in one word.",
+  "chunks": [
+   [
+    "LOWKEY PEAK JAPAN:",
+    3
+   ],
+   [
+    "A WEATHER REPORT",
+    3
+   ],
+   [
+    "AND A BOY BAND",
+    3
+   ],
+   [
+    "FAREWELL",
+    2
+   ],
+   [
+    "IN ONE WORD.",
+    2
+   ]
+  ]
+ },
+ {
+  "text": "Storm or boy band, which did you think of first?",
+  "chunks": [
+   [
+    "STORM",
+    1
+   ],
+   [
+    "OR BOY BAND,",
+    2
+   ],
+   [
+    "WHICH DID YOU",
+    2
+   ],
+   [
+    "THINK OF FIRST?",
+    3
+   ]
+  ]
+ },
+ {
+  "text": "Full breakdown in Sunday's recap.",
+  "chunks": [
+   [
+    "FULL BREAKDOWN",
+    2
+   ],
+   [
+    "IN SUNDAY'S RECAP.",
+    3
+   ]
+  ]
+ }
+]
