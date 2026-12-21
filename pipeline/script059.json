@@ -1,0 +1,20 @@
+[
+ {"text": "Robert Pattinson is the new James Bond... but he's not the only new Bond!",
+  "chunks": [["ROBERT PATTINSON", 4], ["IS THE NEW", 3], ["JAMES BOND...", 3], ["BUT HE'S NOT", 3], ["THE ONLY", 2], ["NEW BOND!", 3]]},
+ {"text": "And get this... the other Bond just got a sequel, before Pattinson's movie even starts filming!",
+  "chunks": [["AND GET THIS...", 4], ["THE OTHER BOND", 4], ["JUST GOT A SEQUEL,", 4], ["BEFORE PATTINSON'S", 4], ["MOVIE EVEN", 3], ["STARTS FILMING!", 4]]},
+ {"text": "His name is Patrick Gibson, and he plays double-oh-seven in the video game, double-oh-seven First Light.",
+  "chunks": [["HIS NAME IS", 3], ["PATRICK GIBSON,", 4], ["AND HE PLAYS 007", 4], ["IN THE VIDEO GAME", 4], ["007 FIRST LIGHT.", 4]]},
+ {"text": "It came out in May, and it's sold over 5 million copies.",
+  "chunks": [["IT CAME OUT", 3], ["IN MAY,", 2], ["AND IT'S SOLD", 3], ["OVER 5 MILLION", 4], ["COPIES.", 2]]},
+ {"text": "On December 18, the studio confirmed a sequel, with Gibson back as Bond.",
+  "chunks": [["ON DECEMBER 18,", 4], ["THE STUDIO", 3], ["CONFIRMED A SEQUEL,", 4], ["WITH GIBSON", 3], ["BACK AS BOND.", 3]]},
+ {"text": "Pattinson was only cast in November, and his movie reportedly won't start filming until twenty twenty seven.",
+  "chunks": [["PATTINSON WAS", 3], ["ONLY CAST", 3], ["IN NOVEMBER,", 3], ["AND HIS MOVIE", 3], ["REPORTEDLY WON'T", 4], ["START FILMING", 3], ["UNTIL 2027.", 4]]},
+ {"text": "And the studio says the game has zero connection to the movie. So yeah, two Bonds at once. Lowkey iconic.",
+  "chunks": [["AND THE STUDIO SAYS", 4], ["THE GAME HAS", 3], ["ZERO CONNECTION", 4], ["TO THE MOVIE.", 3], ["SO YEAH,", 2], ["TWO BONDS AT ONCE.", 4], ["LOWKEY ICONIC.", 3]]},
+ {"text": "Which Bond are you locked in on?",
+  "chunks": [["WHICH BOND", 3], ["ARE YOU", 2], ["LOCKED IN ON?", 3]]},
+ {"text": "Full breakdown in Sunday's recap.",
+  "chunks": [["FULL BREAKDOWN", 3], ["IN SUNDAY'S RECAP.", 4]]}
+]
