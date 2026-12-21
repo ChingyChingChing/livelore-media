@@ -10,50 +10,44 @@ the task instructions (2-source fact checks, no criminal-allegation stories, ori
 Data source: python3 pipeline/yt_analytics.py (YouTube Analytics API: per-video views, engaged views, avg view
 duration, retention curves). Metricool stats are no longer needed.
 
-Last updated: 2026-12-17 (Thursday review; YouTube channel data runs to Dec 14, per-video to ~Dec 15, ~2-3 days
-lag; #44-#47 have no per-video data yet, public counts only). TikTok / Facebook / Instagram numbers come from
-Metricool brand 7924744 and are saved in platform_log.csv.
+Last updated: 2026-12-21 (Monday review; YouTube channel data runs to Dec 18, per-video to ~Dec 18-19, ~2-3 days
+lag; #52-#55 have no per-video data yet, public counts only; #56 not live yet). TikTok / Facebook / Instagram numbers
+come from Metricool brand 7924744 and are saved in platform_log.csv.
 
-## Latest numbers (Thursday review 2026-12-17, YouTube data to Dec 14)
-- YouTube: Dec 12-14 had 2,538 views (937, 388, 1,213). Dec 8-14 6,397 views (~910/day, +14% on Dec 5-11).
-  Public lifetime 22,016 (+2,700 since Monday). Subs 7 (+1 -1 since Monday).
-- Cross-posts, totals since Dec 10 (13 Shorts, #34-#46): TikTok 7,639 views (+3,566 since Monday), 3 followers
-  (+0); Facebook ~2,800 reel views (+~1,050), ~200 per reel, avg watch 2-4 s, 0 followers; Instagram 1,093 views
-  (+449), 0 followers. TikTok is the fastest-growing platform by views; no platform is gaining followers.
-- MORNING SLOT PROBLEM (YouTube only): Shorts with 2+ days of data, 07:00 #33 122, #34 102, #35 1,402, #39 345,
-  #41 64, #43 100 (median ~111, median 15% stayed) vs 19:00 #36 1,189, #37 1,171, #38 404, #40 326, #42 1,042
-  (median 1,042, 46% stayed). Public counts: #44 (eve) 245, #46 (eve) 972, #45 (morn) 20. TikTok shows no slot gap
-  (morning median ~590 vs evening ~670), so it is a YouTube time-of-day effect, not the topics. -> slot moved.
-- Speed test is CONFOUNDED: since #39 every odd (1.26) Short is a 07:00 Short. 1.26: #39 345, #41 64, #43 100;
-  1.18: #38 404, #40 326, #42 1,042. Can't tell speed from slot. -> test re-assigned (see Voice speed).
-- Best: #42 Kenshi Yonezu / Chainsaw Man drew the anime art (40 s, contradiction, 1.18, lofi, 19:00, Asia):
-  1,042 views, 50% stayed, 1 sub, 3-11 s loss 40 pts (lowest of #38-#43). Huge franchise (Chainsaw Man) named in
-  the first 3 words + a record in sentence 2 (first Japanese song to go Gold in the US). #46 Hunger Games lost No. 1
-  to a Nativity film (contradiction, 19:00) already has 972 public views in ~1.5 days.
-- Worst: #41 Penn Badgley's movie author (direct_question, 1.26, 07:00): 64 views, 8% stayed, 19% retention;
-  Instagram skip rate 97% (worst ever). The story was the author, not the star: 3rd Short that confirms the
-  "franchise/star is the story" rule (#33 123, #34 102, #41 64). #45 Meta outage: 20 YouTube, 7 Facebook, 17
-  Instagram views (morning, and Meta's own apps barely showed a Short about Meta breaking).
-- Curves (#38-#43): the steepest 1-second drop is at 4.0-5.0 s on #38, #39, #40, #43 (20-25 pts), i.e. the LAST
-  words of sentence 1, just before the cut ("...scores in the 20s?", "...90 million+ sales!", "...Friends star
-  showed up.", "...of the trilogy: 77%!"). Viewers leave once the hook line has given its answer. #42 (sentence 1
-  ends on "...drawing the anime art TOO!", an open promise) held 100% at 5 s and dropped later (6 s).
-  3-11 s loss: evening 36-61 (median 40), morning 53-64 (median 57). Tease bar (#34-#43, 10 Shorts): evening median
-  40 vs baseline 43 = no gain, no harm. Kept (see Tease bar).
-- Hooks (#21-#43 with data): contradiction median 686 views (8 Shorts: 981, 972, 378, 400, 102, 1,171, 326,
-  1,042), direct_question 323 (6), surprising_number 233 (8). Same order before two-a-day (#21-#32) and after,
-  so it is not the slot. -> contradiction becomes the default hook.
-- Instagram skip rate (swiped in first 3 s): median ~61%. Best #35 Spider-Man and #46 Hunger Games 49%; worst #41
-  97%, #42 77%, #45 75%. Instagram avg watch ~7 s, Facebook 2-4 s, YouTube 14-29 s. TikTok gives no watch-time.
-- Projection: Dec 8-14 ~910/day = ~82,000 Shorts views per 90 days (0.8% of 10M); Dec 10-14 pace (~1,250/day)
-  = ~113,000 (1.1%). Subs ~0-1/week (7 of 1,000). YPP is far off; fixing the morning Short is the biggest lever
-  (morning Shorts get ~1/9 the YouTube views of evening ones).
+## Latest numbers (Monday review 2026-12-21, YouTube data to Dec 18)
+- YouTube: Dec 15-18 had 4,634 views (437, 1,049, 1,534, 1,614; ~1,160/day). Dec 12-18 7,165 views (+12% on
+  Dec 8-14). Public lifetime 28,036 (+6,020 since Thursday). Subs 8 (+1).
+- Cross-posts, totals since Dec 10 (21 Shorts, #34-#54): TikTok 20,804 views (+~13,200 since Thursday), 4 followers
+  (+1); Facebook 4,451 reel views (+~1,650), ~200-350 per reel, avg watch 1-5 s, 0 followers; Instagram 2,156 views
+  (+~1,060), 0 followers. TikTok is the fastest-growing platform by far (#48 Narnia: 5,328 TikTok views vs 242 on
+  YouTube). Only TikTok and YouTube gained a follower.
+- Best: #49 Avengers: Doomsday is the first Rotten Avengers movie (contradiction, 1.26, CONTINUOUS opening, 07:00):
+  1,003 views (1,210 public), 64% stayed, 51% retention, steepest drop only 13 pts and not until 8.3 s; Instagram
+  skip rate 37% (2nd best ever). Biggest franchise + a record-style twist in the first 3 words, again.
+- Worst: #45 Meta outage still (21 views). Of the new ones, #48 Narnia / Meryl Streep (contradiction, cut, 19:00):
+  242 views, 30% stayed; drop of 17 pts at 4.3-5.3 s on the end of sentence 1, right before the cut. The same
+  Short was our best ever on TikTok (5,328): fan-debate stories travel on TikTok, not on YouTube.
+- OPENING CUT TEST (#46-#51 with data): continuous #46 1,037 / #49 1,003 / #50 1,043 views, stayed 63/64/55%,
+  3-11 s loss 44/49/44, steepest drop at 10.5 / 8.3 / 7.8 s (11-14 pts). Cut #47 356 / #48 242 / #51 454, stayed
+  47/30/48%, 3-11 s loss 33/52/58, steepest drop at 6.3 / 4.3 / 4.8 s (11-22 pts). On every continuous curve the
+  4-5 s cliff is gone. 3 per arm: continuous leads clearly but the test closes Thursday (5 per arm: #52-#55 data).
+- Slot: 07:00 recovered before the move: #47 356, #49 1,003, #51 454 (median 454, 48% stayed) vs evening #44 249,
+  #46 1,037, #48 242, #50 1,043 (median ~640, 43% stayed). The Dec 9-15 morning gap (~111 median) was probably
+  partly topics (#34, #41, #43 were weak stories). 10:00 Shorts so far (public, <2 days): #53 325, #55 349.
+- Speed (side check, confounded with slot): 1.26 #46, #47, #49, #51 median ~730 views, 49% retention; 1.18 #44,
+  #48, #50 median 249, 45%. Leans 1.26; the clean test (#52+) has no data yet.
+- Hooks (#44-#51): contradiction 1,037 / 242 / 1,003; direct_question 249 / 356 / 454; surprising_number 21 / 1,043.
+  Contradiction stays default.
+- Instagram skip rate (#47-#54): 27-76%, median ~55%. Best #52 South Park 27% and #49 Avengers 37%; worst #50
+  Kanji 76% (opens on a Japanese word non-Japanese viewers can't read). Instagram avg watch 4-18 s.
+- Projection: Dec 12-18 ~1,024/day = ~92,000 Shorts views per 90 days (0.9% of 10M); Dec 16-18 pace (~1,400/day)
+  = ~126,000 (1.3%). Subs ~1/week (8 of 1,000): views grow, subscribers don't. YPP is far off; the next lever after
+  the opening fix is turning viewers into subscribers (queued test below).
 
-## Previous numbers (Monday review 2026-12-14, YouTube data to Dec 11)
-- YouTube Dec 8-11 3,878 views (Dec 11 2,486 = best day ever). Subs 7. TikTok 4,073 views / 3 followers,
-  Facebook 1,745, Instagram 644. Best #35 Spider-Man trailer record (1,210, 56% stayed); worst #34 Nolan song
-  nomination (104, 10% stayed). 11 of 12 curves drop hardest at 4.5-5.5 s. Music test closed (no music from #46);
-  opening-cut test started at #46.
+## Previous numbers (Thursday review 2026-12-17, YouTube data to Dec 14)
+- YouTube Dec 8-14 6,397 views; subs 7. TikTok 7,639, Facebook ~2,800, Instagram 1,093 (since Dec 10). Best #42
+  Chainsaw Man singer (1,042); worst #41 Penn Badgley's author (64). Morning slot moved 07:00 -> 10:00, speed test
+  re-assigned by mod 4, contradiction made the default hook.
 
 ## Topics
 OWNER INSTRUCTION (2026-11-27): this is a WORLDWIDE pop culture channel. The Asia angle is a flavour, not the default.
@@ -98,6 +92,9 @@ Recent runs drifted: 12 of the last 14 Shorts were logged Asia-angle and 2 of th
   "...and now he's drawing the anime art too!" and held 100% at 5 s. Keep the punchline number or the "why" for
   sentence 2 or 3: e.g. "Dune Part Three just got the worst score of the trilogy... and it's not even close."
 - Make the first on-screen text carry the hook on its own (works on mute).
+- Soft note (2026-12-21, 1 Short): keep the first 3 s readable for an English-speaking viewer. #50 opened on the
+  kanji itself: Instagram skip rate 76% (worst of the week) even though YouTube was fine (1,043). Show non-Latin
+  script after the English hook line, not instead of it.
 
 ## The first 12 seconds (MANDATORY, updated 2026-11-30)
 - Everything spoken before ~12 s must be hook, stakes or payoff tease. No dates, weekdays, venues, "first up",
@@ -177,6 +174,16 @@ Recent runs drifted: 12 of the last 14 Shorts were logged Asia-angle and 2 of th
 - Log it in shorts_log.csv column open_cut (cut / continuous). Judge on the 3-11 s loss, stayed % and
   retention % at ~5 Shorts per arm (about Dec 21-24, after the data lag).
 - Check a still at ST[1] + 0.5 s before uploading: on continuous Shorts it must look like the hook scene.
+- 2026-12-21 interim (3 Shorts per arm with data): continuous leads (median 1,037 vs 356 views, 63% vs 47% stayed,
+  3-11 s loss 44 vs 52; the 4-5 s cliff is gone on all 3 continuous curves). Keep the arms as they are until
+  Thursday's review judges #46-#55 (5 per arm). Do not switch early.
+
+## NEXT TEST (queued 2026-12-21, starts when the opening-cut test closes on Thursday)
+- Subscribe ending. Why: 28,000 lifetime YouTube views but 8 subs (~1 per 3,500 views); all Shorts end with a
+  question + "Full breakdown in Sunday's recap." and no reason to follow. Planned arms (by Short number, replacing
+  the opening-cut slot): current ending vs a last line that gives a reason to follow, e.g. "Follow, I break down
+  one of these every morning and night." (max ~2 s, no begging). Judge on subs gained per 1,000 views + end-of-curve
+  retention. Thursday's review writes the exact assignment; the daily task keeps the current ending until then.
 
 ## Post time
 - Two slots a day (owner, 2026-12-09). Allowed range for changes: 06:00-22:00 HKT, two slots at least 8 hours apart.
@@ -186,6 +193,8 @@ Recent runs drifted: 12 of the last 14 Shorts were logged Asia-angle and 2 of th
   46% for 19:00 (5 Shorts); TikTok shows no such gap, so the topics are not the cause. Metricool's YouTube
   best-time index for this account (HKT) peaks at 10:00 (10,537) vs 07:00 (7,349). Judge after ~5 Shorts at 10:00.
 - Order of the day stays: the morning Short has the odd number, the evening Short the even number.
+- 2026-12-21: 10:00 kept, no data yet (#53, #55 have public counts only). Note the last 07:00 Shorts recovered
+  (#47 356, #49 1,003, #51 454 vs ~111 median before), so 10:00 must beat ~450 median views to stay; judge ~Dec 28.
 
 ## Publishing check (not a strategy change)
 - 2026-11-30: Short 23 FAILED to publish. Metricool status ERROR: "You have reached your Metricool account limit."
@@ -195,6 +204,12 @@ Recent runs drifted: 12 of the last 14 Shorts were logged Asia-angle and 2 of th
   Short 18 went live late, on Nov 29.
 
 ## Changelog
+- 2026-12-21: Monday review (YouTube to Dec 18; TikTok/FB/IG to Dec 20). YouTube Dec 12-18 7,165 views (+12%),
+  subs 8 (+1). TikTok 20,804 views since Dec 10 (+~13,200; #48 Narnia 5,328), FB 4,451, IG 2,156; followers: TikTok
+  4 (+1), FB 0, IG 0. No rule flipped: opening-cut test leads continuous (1,037 vs 356 median views, 63% vs 47%
+  stayed, 3 per arm) but closes Thursday at 5 per arm; speed test (#52+) has no data; 10:00 slot has no data and the
+  07:00 Shorts had recovered (median 454). Queued the next test (subscribe ending: 8 subs from 28k views). Research
+  added to playbook.md. No render/music/voice code change: curves point at the cut, which the running test covers.
 - 2026-12-17: Thursday review (YouTube to Dec 14; TikTok/FB/IG to Dec 17). YouTube Dec 8-14 6,397 views (+14%),
   subs 7 (+0). TikTok 7,639 views since Dec 10 (+3,566 since Monday), FB ~2,800, IG 1,093; followers flat everywhere.
   (1) Morning slot 07:00 -> 10:00 HKT from #53: 07:00 YouTube median ~111 views / 15% stayed vs 19:00 1,042 / 46%

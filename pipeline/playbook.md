@@ -96,6 +96,33 @@ The weekly task refreshes this file. Last updated: 2026-12-07 (research + our ow
   big franchises (Spider-Man ~1,150-1,210 on each); TikTok also liked the Nolan/Taylor Swift awards Short (859) that
   YouTube buried (104). Facebook gives every reel ~200 views but ~3 s average watch. Instagram skip rate 49-66%.
 
+## Research update 2026-12-21 (vendor and creator blogs again; nothing official or new from YouTube, TikTok or Meta)
+- YouTube Shorts: guides still describe seed-audience testing that stops when early retention / swipe-away is weak,
+  and the first ~2 s as the main filter (vidIQ; unverified). One guide claims viewers swipe if the same frame holds
+  for 4+ s (unverified rule of thumb). Our own data says the opposite risk is bigger for us: a hard scene cut at
+  ~5 s is where most viewers left, and removing it (continuous opening, #46/#49/#50) took the cliff away. A slow
+  push-in keeps motion without a cut. 30-45 s still quoted as the sweet spot (vendor, unverified; we sit at 38-42 s).
+  Sources: vidIQ https://vidiq.com/blog/post/youtube-shorts-algorithm/ ; Socialync
+  https://www.socialync.io/blog/youtube-shorts-algorithm-2026.md (vendor).
+- TikTok: vendor guides repeat "hook resolved by ~3 s", burned-in captions, structure 0-3 s hook / 3-10 s context /
+  value; ~40% of first views reportedly start muted (vendor, unverified). "Expert explainer" is said to be the most
+  common viral storyline in a 13.5M-clip sample (OpusClip, vendor, method not shown). Matches what we already do.
+  Sources: OpusClip https://www.opus.pro/blog/viral-tiktoks-first-3-seconds-2026 and
+  https://www.opus.pro/blog/anatomy-of-a-viral-tiktok-2026 (vendor); Teleprompter (quotes TikTok business guidance)
+  https://teleprompter.com/blog/tiktok-3-second-rule .
+- Instagram Reels: skip rate = share of views that swiped in the first 3 s; advice is to open on the most
+  interesting moment or bold text, never on setup. Sends per reach are reported as the strongest signal for
+  non-followers (Mosseri via vendor, unverified). Trial Reels (shown to non-followers only) reportedly need a public
+  account with 1,000+ followers: we have 0, so not available to us yet (unverified, check Instagram help).
+  Sources: SocialPilot https://www.socialpilot.co/blog/instagram-reels-algorithm (vendor); Buffer
+  https://buffer.com/resources/instagram-trial-reels/ ; Meta newsroom (Dec 2024)
+  https://about.fb.com/news/2024/12/trial-reels-try-content-non-followers-first-see-what-perfo/ .
+- Our own cross-platform read (#34-#54): TikTok rewards fan debates and celebrity clashes (#48 Narnia/Meryl Streep
+  5,328; #44 Doechii vs Gotye 1,665; #52 South Park 1,409) that YouTube buried (242-249 for #48/#44). YouTube rewards
+  record-number franchise stories (#49 Avengers, #46 Hunger Games, #50 Arashi ~1,000-1,040). Facebook gives every
+  reel ~200-350 views with 1-5 s watch time. Instagram skip rate best when line 1 is a famous name + twist (#52 27%,
+  #49 37%), worst when the first frame is a word most viewers can't read (#50 kanji, 76%).
+
 ## Still unknown (needs our own data)
 - ANSWERED 2026-12-14 music: lofi gave no lift (16 Shorts); dropped.
 - Which hook pattern works for our audience (15 Shorts with data: no clear winner yet, nobody_talking_about worst on views); best length (35–40 s vs ~50 s test, 2 Shorts per arm so far); ANSWERED 2026-11-30 voice: bm_george 1.18 (5 Shorts, mean 61% retention vs 38% for am_puck 1.3); Asia-angle vs global (13 of 16 were Asia-angle, too few global to compare); post time.
@@ -104,6 +131,7 @@ The weekly task refreshes this file. Last updated: 2026-12-07 (research + our ow
 - ANSWERED 2026-11-24: our curves drop hardest at ~5–11 s, earlier than the ~16 s study figure (see strategy.md).
 
 ## Changelog
+- 2026-12-21: research update (Shorts seed testing and the 4 s frame claim vs our cut finding, TikTok hook/structure guides, Instagram skip rate and Trial Reels eligibility; vendor numbers marked unverified) plus cross-platform topic findings from #34-#54.
 - 2026-12-14: research update (Shorts swipe-vs-watch-time claims, TikTok new-account advice, Instagram originality rule confirmed; vendor numbers marked unverified) plus first cross-platform findings from our data. Music question answered (no lift from lofi).
 - 2026-12-07: research update (on-screen open loop / pattern interrupt, unverified numbers; warning against unanswered teases; news freshness; metrics to track). Added our finding that the 5-7 s drop persists after the script fix.
 - 2026-11-30: added research update (seed-audience testing, Metricool traffic split, 0-3 s hook / 3-5 s promise structure, Shorts Series, subscriber-conversion benchmarks marked unverified). Voice question answered from our own data.
