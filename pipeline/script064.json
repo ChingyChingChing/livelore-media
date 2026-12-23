@@ -1,0 +1,267 @@
+[
+ {
+  "text": "Tarantino wrote Brad Pitt a new movie... then decided not to direct it!",
+  "chunks": [
+   [
+    "TARANTINO",
+    4
+   ],
+   [
+    "WROTE BRAD PITT",
+    3
+   ],
+   [
+    "A NEW MOVIE...",
+    4
+   ],
+   [
+    "THEN DECIDED",
+    3
+   ],
+   [
+    "NOT TO",
+    2
+   ],
+   [
+    "DIRECT IT!",
+    3
+   ]
+  ]
+ },
+ {
+  "text": "And get this... it reportedly cost 200 million dollars, his most expensive script ever!",
+  "chunks": [
+   [
+    "AND GET THIS...",
+    3
+   ],
+   [
+    "IT REPORTEDLY COST",
+    6
+   ],
+   [
+    "$200 MILLION,",
+    7
+   ],
+   [
+    "HIS MOST",
+    2
+   ],
+   [
+    "EXPENSIVE SCRIPT",
+    4
+   ],
+   [
+    "EVER!",
+    2
+   ]
+  ]
+ },
+ {
+  "text": "And it brings back Cliff Booth, the role that won Pitt an acting Oscar!",
+  "chunks": [
+   [
+    "AND IT",
+    2
+   ],
+   [
+    "BRINGS BACK",
+    2
+   ],
+   [
+    "CLIFF BOOTH,",
+    2
+   ],
+   [
+    "THE ROLE",
+    2
+   ],
+   [
+    "THAT WON PITT",
+    3
+   ],
+   [
+    "AN ACTING OSCAR!",
+    5
+   ]
+  ]
+ },
+ {
+  "text": "So why say no? He loved the script, but said he'd be walking the same ground again.",
+  "chunks": [
+   [
+    "SO WHY",
+    2
+   ],
+   [
+    "SAY NO?",
+    2
+   ],
+   [
+    "HE LOVED",
+    2
+   ],
+   [
+    "THE SCRIPT,",
+    2
+   ],
+   [
+    "BUT SAID",
+    2
+   ],
+   [
+    "HE'D BE WALKING",
+    4
+   ],
+   [
+    "THE SAME GROUND",
+    3
+   ],
+   [
+    "AGAIN.",
+    2
+   ]
+  ]
+ },
+ {
+  "text": "For his last movie, he wants uncharted territory.",
+  "chunks": [
+   [
+    "FOR HIS",
+    2
+   ],
+   [
+    "LAST MOVIE,",
+    3
+   ],
+   [
+    "HE WANTS",
+    2
+   ],
+   [
+    "UNCHARTED",
+    3
+   ],
+   [
+    "TERRITORY.",
+    4
+   ]
+  ]
+ },
+ {
+  "text": "Then Pitt slid in with an idea: David Fincher, the Fight Club director! Tarantino called it too cool.",
+  "chunks": [
+   [
+    "THEN PITT",
+    2
+   ],
+   [
+    "SLID IN",
+    2
+   ],
+   [
+    "WITH AN IDEA:",
+    5
+   ],
+   [
+    "DAVID FINCHER,",
+    4
+   ],
+   [
+    "THE FIGHT CLUB",
+    3
+   ],
+   [
+    "DIRECTOR!",
+    3
+   ],
+   [
+    "TARANTINO",
+    4
+   ],
+   [
+    "CALLED IT",
+    2
+   ],
+   [
+    "TOO COOL.",
+    2
+   ]
+  ]
+ },
+ {
+  "text": "Now it's on Netflix. Critics are in the high 70s, but the audience score is reportedly 90. The fans ate!",
+  "chunks": [
+   [
+    "NOW IT'S",
+    2
+   ],
+   [
+    "ON NETFLIX.",
+    3
+   ],
+   [
+    "CRITICS ARE IN",
+    4
+   ],
+   [
+    "THE HIGH 70s,",
+    5
+   ],
+   [
+    "BUT THE AUDIENCE",
+    5
+   ],
+   [
+    "SCORE IS",
+    2
+   ],
+   [
+    "REPORTEDLY 90.",
+    6
+   ],
+   [
+    "THE FANS ATE!",
+    3
+   ]
+  ]
+ },
+ {
+  "text": "So is Fincher the W, or should Tarantino have done it?",
+  "chunks": [
+   [
+    "SO IS",
+    2
+   ],
+   [
+    "FINCHER THE W,",
+    6
+   ],
+   [
+    "OR SHOULD",
+    2
+   ],
+   [
+    "TARANTINO",
+    4
+   ],
+   [
+    "HAVE DONE IT?",
+    3
+   ]
+  ]
+ },
+ {
+  "text": "Full breakdown in Sunday's recap.",
+  "chunks": [
+   [
+    "FULL BREAKDOWN",
+    3
+   ],
+   [
+    "IN SUNDAY'S RECAP.",
+    6
+   ]
+  ]
+ }
+]
