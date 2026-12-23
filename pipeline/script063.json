@@ -1,0 +1,243 @@
+[
+ {
+  "text": "Clint Eastwood became a Hollywood legend... after a studio dropped him for the weirdest reason!",
+  "chunks": [
+   [
+    "CLINT EASTWOOD",
+    4
+   ],
+   [
+    "BECAME A",
+    2
+   ],
+   [
+    "HOLLYWOOD LEGEND...",
+    5
+   ],
+   [
+    "AFTER A STUDIO",
+    4
+   ],
+   [
+    "DROPPED HIM FOR",
+    3
+   ],
+   [
+    "THE WEIRDEST REASON!",
+    5
+   ]
+  ]
+ },
+ {
+  "text": "And get this... his friend Burt Reynolds said it was because his Adam's apple stuck out too far!",
+  "chunks": [
+   [
+    "AND GET THIS...",
+    4
+   ],
+   [
+    "HIS FRIEND",
+    2
+   ],
+   [
+    "BURT REYNOLDS",
+    4
+   ],
+   [
+    "SAID IT WAS",
+    3
+   ],
+   [
+    "BECAUSE HIS",
+    2
+   ],
+   [
+    "ADAM'S APPLE",
+    4
+   ],
+   [
+    "STUCK OUT TOO FAR!",
+    4
+   ]
+  ]
+ },
+ {
+  "text": "Now the star of Dirty Harry has died at ninety-six. His family says he passed away peacefully at his ranch.",
+  "chunks": [
+   [
+    "NOW THE STAR",
+    3
+   ],
+   [
+    "OF DIRTY HARRY",
+    4
+   ],
+   [
+    "HAS DIED AT 96.",
+    5
+   ],
+   [
+    "HIS FAMILY SAYS",
+    4
+   ],
+   [
+    "HE PASSED AWAY",
+    4
+   ],
+   [
+    "PEACEFULLY",
+    3
+   ],
+   [
+    "AT HIS RANCH.",
+    3
+   ]
+  ]
+ },
+ {
+  "text": "After that studio let him go, he landed a TV western called Rawhide.",
+  "chunks": [
+   [
+    "AFTER THAT",
+    3
+   ],
+   [
+    "STUDIO LET HIM GO,",
+    4
+   ],
+   [
+    "HE LANDED",
+    3
+   ],
+   [
+    "A TV WESTERN",
+    4
+   ],
+   [
+    "CALLED RAWHIDE.",
+    4
+   ]
+  ]
+ },
+ {
+  "text": "Then he made A Fistful of Dollars in Europe, for just fifteen thousand dollars. It made him a movie star.",
+  "chunks": [
+   [
+    "THEN HE MADE",
+    3
+   ],
+   [
+    "A FISTFUL OF",
+    3
+   ],
+   [
+    "DOLLARS IN EUROPE,",
+    5
+   ],
+   [
+    "FOR JUST $15,000.",
+    6
+   ],
+   [
+    "IT MADE HIM",
+    3
+   ],
+   [
+    "A MOVIE STAR.",
+    4
+   ]
+  ]
+ },
+ {
+  "text": "Then he started directing, and won four Oscars. At seventy-four, he became the oldest Best Director winner ever!",
+  "chunks": [
+   [
+    "THEN HE STARTED",
+    3
+   ],
+   [
+    "DIRECTING,",
+    3
+   ],
+   [
+    "AND WON 4 OSCARS.",
+    5
+   ],
+   [
+    "AT 74,",
+    4
+   ],
+   [
+    "HE BECAME",
+    2
+   ],
+   [
+    "THE OLDEST",
+    3
+   ],
+   [
+    "BEST DIRECTOR",
+    4
+   ],
+   [
+    "WINNER EVER!",
+    4
+   ]
+  ]
+ },
+ {
+  "text": "And he was still locked in at ninety-four, directing Juror Number Two.",
+  "chunks": [
+   [
+    "AND HE WAS STILL",
+    4
+   ],
+   [
+    "LOCKED IN AT 94,",
+    6
+   ],
+   [
+    "DIRECTING",
+    3
+   ],
+   [
+    "JUROR #2.",
+    5
+   ]
+  ]
+ },
+ {
+  "text": "What's your favourite Clint Eastwood movie?",
+  "chunks": [
+   [
+    "WHAT'S YOUR",
+    2
+   ],
+   [
+    "FAVOURITE",
+    3
+   ],
+   [
+    "CLINT EASTWOOD",
+    4
+   ],
+   [
+    "MOVIE?",
+    2
+   ]
+  ]
+ },
+ {
+  "text": "Full breakdown in Sunday's recap.",
+  "chunks": [
+   [
+    "FULL BREAKDOWN",
+    3
+   ],
+   [
+    "IN SUNDAY'S RECAP.",
+    4
+   ]
+  ]
+ }
+]
