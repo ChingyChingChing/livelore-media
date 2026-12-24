@@ -1,0 +1,264 @@
+[
+ {
+  "text": "The Rock is back in Jumanji... but this time, somebody's mom is controlling him!",
+  "chunks": [
+   [
+    "THE ROCK",
+    2
+   ],
+   [
+    "IS BACK",
+    2
+   ],
+   [
+    "IN JUMANJI...",
+    4
+   ],
+   [
+    "BUT THIS TIME,",
+    3
+   ],
+   [
+    "SOMEBODY'S MOM",
+    4
+   ],
+   [
+    "IS CONTROLLING",
+    4
+   ],
+   [
+    "HIM!",
+    1
+   ]
+  ]
+ },
+ {
+  "text": "And get this... critics just gave it the worst score of the whole franchise!",
+  "chunks": [
+   [
+    "AND GET THIS...",
+    3
+   ],
+   [
+    "CRITICS JUST",
+    3
+   ],
+   [
+    "GAVE IT",
+    2
+   ],
+   [
+    "THE WORST SCORE",
+    3
+   ],
+   [
+    "OF THE WHOLE",
+    3
+   ],
+   [
+    "FRANCHISE!",
+    2
+   ]
+  ]
+ },
+ {
+  "text": "Around 50 percent, when the last two got over 70!",
+  "chunks": [
+   [
+    "AROUND 50%,",
+    5
+   ],
+   [
+    "WHEN THE",
+    2
+   ],
+   [
+    "LAST TWO",
+    2
+   ],
+   [
+    "GOT OVER 70!",
+    5
+   ]
+  ]
+ },
+ {
+  "text": "So the game spills into the real world, and Spencer's mom gets dragged in as The Rock's character!",
+  "chunks": [
+   [
+    "SO THE GAME",
+    3
+   ],
+   [
+    "SPILLS INTO",
+    3
+   ],
+   [
+    "THE REAL WORLD,",
+    4
+   ],
+   [
+    "AND SPENCER'S",
+    3
+   ],
+   [
+    "MOM",
+    1
+   ],
+   [
+    "GETS DRAGGED IN",
+    4
+   ],
+   [
+    "AS THE ROCK'S",
+    3
+   ],
+   [
+    "CHARACTER!",
+    3
+   ]
+  ]
+ },
+ {
+  "text": "Some critics say the plot is cooked: way too much going on!",
+  "chunks": [
+   [
+    "SOME CRITICS SAY",
+    4
+   ],
+   [
+    "THE PLOT",
+    2
+   ],
+   [
+    "IS COOKED:",
+    3
+   ],
+   [
+    "WAY TOO MUCH",
+    3
+   ],
+   [
+    "GOING ON!",
+    3
+   ]
+  ]
+ },
+ {
+  "text": "But plot twist: the 1995 original is Rotten too, only in the 50s!",
+  "chunks": [
+   [
+    "BUT PLOT TWIST:",
+    3
+   ],
+   [
+    "THE 1995",
+    5
+   ],
+   [
+    "ORIGINAL",
+    4
+   ],
+   [
+    "IS ROTTEN TOO,",
+    4
+   ],
+   [
+    "ONLY IN",
+    2
+   ],
+   [
+    "THE 50s!",
+    3
+   ]
+  ]
+ },
+ {
+  "text": "And it still made over 260 million dollars.",
+  "chunks": [
+   [
+    "AND IT STILL",
+    3
+   ],
+   [
+    "MADE OVER",
+    3
+   ],
+   [
+    "$260 MILLION.",
+    9
+   ]
+  ]
+ },
+ {
+  "text": "So The Rock wears half of the original dice around his neck, a tribute to Robin Williams. That one ate.",
+  "chunks": [
+   [
+    "SO THE ROCK",
+    3
+   ],
+   [
+    "WEARS HALF OF",
+    3
+   ],
+   [
+    "THE ORIGINAL DICE",
+    5
+   ],
+   [
+    "AROUND HIS NECK,",
+    4
+   ],
+   [
+    "A TRIBUTE TO",
+    4
+   ],
+   [
+    "ROBIN WILLIAMS.",
+    4
+   ],
+   [
+    "THAT ONE ATE.",
+    3
+   ]
+  ]
+ },
+ {
+  "text": "The cast says this is the end. So, critics or The Rock?",
+  "chunks": [
+   [
+    "THE CAST SAYS",
+    3
+   ],
+   [
+    "THIS IS",
+    2
+   ],
+   [
+    "THE END.",
+    2
+   ],
+   [
+    "SO, CRITICS",
+    3
+   ],
+   [
+    "OR THE ROCK?",
+    3
+   ]
+  ]
+ },
+ {
+  "text": "Full breakdown in Sunday's recap.",
+  "chunks": [
+   [
+    "FULL BREAKDOWN",
+    3
+   ],
+   [
+    "IN SUNDAY'S RECAP.",
+    6
+   ]
+  ]
+ }
+]
