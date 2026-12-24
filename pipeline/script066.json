@@ -1,0 +1,301 @@
+[
+ {
+  "text": "Home Alone is coming back... but its own director said it can't happen!",
+  "chunks": [
+   [
+    "HOME ALONE",
+    3
+   ],
+   [
+    "IS COMING BACK...",
+    4
+   ],
+   [
+    "BUT ITS OWN",
+    3
+   ],
+   [
+    "DIRECTOR",
+    3
+   ],
+   [
+    "SAID IT",
+    2
+   ],
+   [
+    "CAN'T HAPPEN!",
+    3
+   ]
+  ]
+ },
+ {
+  "text": "And get this... he said it minutes before the news broke!",
+  "chunks": [
+   [
+    "AND GET THIS...",
+    4
+   ],
+   [
+    "HE SAID IT",
+    3
+   ],
+   [
+    "MINUTES BEFORE",
+    4
+   ],
+   [
+    "THE NEWS BROKE!",
+    3
+   ]
+  ]
+ },
+ {
+  "text": "And Macaulay Culkin is in. Kevin is coming back!",
+  "chunks": [
+   [
+    "AND MACAULAY",
+    4
+   ],
+   [
+    "CULKIN IS IN.",
+    4
+   ],
+   [
+    "KEVIN IS",
+    3
+   ],
+   [
+    "COMING BACK!",
+    3
+   ]
+  ]
+ },
+ {
+  "text": "Director Chris Columbus says Catherine O'Hara, Kevin's mom, was 50 percent of Home Alone.",
+  "chunks": [
+   [
+    "DIRECTOR",
+    3
+   ],
+   [
+    "CHRIS COLUMBUS",
+    4
+   ],
+   [
+    "SAYS",
+    1
+   ],
+   [
+    "CATHERINE O'HARA,",
+    6
+   ],
+   [
+    "KEVIN'S MOM,",
+    3
+   ],
+   [
+    "WAS 50%",
+    4
+   ],
+   [
+    "OF HOME ALONE.",
+    4
+   ]
+  ]
+ },
+ {
+  "text": "She died in January, so to him, a sequel can't work.",
+  "chunks": [
+   [
+    "SHE DIED",
+    2
+   ],
+   [
+    "IN JANUARY,",
+    5
+   ],
+   [
+    "SO TO HIM,",
+    3
+   ],
+   [
+    "A SEQUEL",
+    3
+   ],
+   [
+    "CAN'T WORK.",
+    2
+   ]
+  ]
+ },
+ {
+  "text": "But that same day, reports said Disney already has one in the works, with Seth Rogen! And reportedly, nobody told Columbus.",
+  "chunks": [
+   [
+    "BUT THAT",
+    2
+   ],
+   [
+    "SAME DAY,",
+    2
+   ],
+   [
+    "REPORTS SAID",
+    3
+   ],
+   [
+    "DISNEY ALREADY",
+    5
+   ],
+   [
+    "HAS ONE",
+    2
+   ],
+   [
+    "IN THE WORKS,",
+    3
+   ],
+   [
+    "WITH SETH ROGEN!",
+    4
+   ],
+   [
+    "AND REPORTEDLY,",
+    5
+   ],
+   [
+    "NOBODY TOLD",
+    4
+   ],
+   [
+    "COLUMBUS.",
+    3
+   ]
+  ]
+ },
+ {
+  "text": "Then Culkin confirmed it himself: it's true!",
+  "chunks": [
+   [
+    "THEN CULKIN",
+    3
+   ],
+   [
+    "CONFIRMED IT",
+    3
+   ],
+   [
+    "HIMSELF:",
+    2
+   ],
+   [
+    "IT'S TRUE!",
+    2
+   ]
+  ]
+ },
+ {
+  "text": "The plot's a secret. But his old pitch is lowkey genius: Kevin's a dad, his own son locks him out, and the kid sets the traps!",
+  "chunks": [
+   [
+    "THE PLOT'S",
+    2
+   ],
+   [
+    "A SECRET.",
+    3
+   ],
+   [
+    "BUT HIS OLD PITCH",
+    4
+   ],
+   [
+    "IS LOWKEY GENIUS:",
+    5
+   ],
+   [
+    "KEVIN'S A DAD,",
+    4
+   ],
+   [
+    "HIS OWN SON",
+    3
+   ],
+   [
+    "LOCKS HIM OUT,",
+    3
+   ],
+   [
+    "AND THE KID",
+    3
+   ],
+   [
+    "SETS THE TRAPS!",
+    3
+   ]
+  ]
+ },
+ {
+  "text": "No release date yet.",
+  "chunks": [
+   [
+    "NO RELEASE DATE",
+    4
+   ],
+   [
+    "YET.",
+    1
+   ]
+  ]
+ },
+ {
+  "text": "So a new Home Alone: is that a W, or should they leave it alone?",
+  "chunks": [
+   [
+    "SO A NEW",
+    3
+   ],
+   [
+    "HOME ALONE:",
+    3
+   ],
+   [
+    "IS THAT A W,",
+    5
+   ],
+   [
+    "OR SHOULD THEY",
+    3
+   ],
+   [
+    "LEAVE IT ALONE?",
+    4
+   ]
+  ]
+ },
+ {
+  "text": "Follow, I break down one of these every morning and night.",
+  "chunks": [
+   [
+    "FOLLOW,",
+    2
+   ],
+   [
+    "I BREAK DOWN",
+    3
+   ],
+   [
+    "ONE OF THESE",
+    3
+   ],
+   [
+    "EVERY MORNING",
+    4
+   ],
+   [
+    "AND NIGHT.",
+    2
+   ]
+  ]
+ }
+]
