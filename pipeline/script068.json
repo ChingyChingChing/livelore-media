@@ -1,0 +1,301 @@
+[
+ {
+  "text": "Before Mickey Mouse, Disney lost its cartoon star... then traded a human to get him back!",
+  "chunks": [
+   [
+    "BEFORE",
+    2
+   ],
+   [
+    "MICKEY MOUSE,",
+    4
+   ],
+   [
+    "DISNEY LOST",
+    3
+   ],
+   [
+    "ITS CARTOON",
+    3
+   ],
+   [
+    "STAR...",
+    2
+   ],
+   [
+    "THEN TRADED",
+    3
+   ],
+   [
+    "A HUMAN",
+    3
+   ],
+   [
+    "TO GET",
+    2
+   ],
+   [
+    "HIM BACK!",
+    2
+   ]
+  ]
+ },
+ {
+  "text": "And get this... he just got a trailer for his own Disney Plus show!",
+  "chunks": [
+   [
+    "AND GET THIS...",
+    4
+   ],
+   [
+    "HE JUST GOT",
+    3
+   ],
+   [
+    "A TRAILER",
+    3
+   ],
+   [
+    "FOR HIS OWN",
+    3
+   ],
+   [
+    "DISNEY+ SHOW!",
+    4
+   ]
+  ]
+ },
+ {
+  "text": "He's a rabbit named Oswald... and losing him is why Mickey exists!",
+  "chunks": [
+   [
+    "HE'S A RABBIT",
+    4
+   ],
+   [
+    "NAMED OSWALD...",
+    4
+   ],
+   [
+    "AND LOSING HIM",
+    4
+   ],
+   [
+    "IS WHY",
+    2
+   ],
+   [
+    "MICKEY EXISTS!",
+    4
+   ]
+  ]
+ },
+ {
+  "text": "Walt Disney's studio created him, but Universal owned him.",
+  "chunks": [
+   [
+    "WALT DISNEY'S",
+    4
+   ],
+   [
+    "STUDIO",
+    3
+   ],
+   [
+    "CREATED HIM,",
+    5
+   ],
+   [
+    "BUT UNIVERSAL",
+    5
+   ],
+   [
+    "OWNED HIM.",
+    2
+   ]
+  ]
+ },
+ {
+  "text": "So Walt lost the rabbit, and made a mouse instead. Massive W.",
+  "chunks": [
+   [
+    "SO WALT LOST",
+    3
+   ],
+   [
+    "THE RABBIT,",
+    4
+   ],
+   [
+    "AND MADE",
+    2
+   ],
+   [
+    "A MOUSE",
+    2
+   ],
+   [
+    "INSTEAD.",
+    2
+   ],
+   [
+    "MASSIVE W.",
+    5
+   ]
+  ]
+ },
+ {
+  "text": "78 years later, Disney wanted Oswald back. And NBC wanted Al Michaels, Disney's star sports commentator.",
+  "chunks": [
+   [
+    "78 YEARS LATER,",
+    7
+   ],
+   [
+    "DISNEY WANTED",
+    4
+   ],
+   [
+    "OSWALD BACK.",
+    4
+   ],
+   [
+    "AND NBC",
+    4
+   ],
+   [
+    "WANTED",
+    2
+   ],
+   [
+    "AL MICHAELS,",
+    4
+   ],
+   [
+    "DISNEY'S STAR",
+    3
+   ],
+   [
+    "SPORTS",
+    1
+   ],
+   [
+    "COMMENTATOR.",
+    4
+   ]
+  ]
+ },
+ {
+  "text": "So they made a deal. NBC got the man, and Disney got the rabbit. No cap!",
+  "chunks": [
+   [
+    "SO THEY MADE",
+    3
+   ],
+   [
+    "A DEAL.",
+    3
+   ],
+   [
+    "NBC GOT",
+    4
+   ],
+   [
+    "THE MAN,",
+    3
+   ],
+   [
+    "AND DISNEY",
+    3
+   ],
+   [
+    "GOT THE RABBIT.",
+    5
+   ],
+   [
+    "NO CAP!",
+    3
+   ]
+  ]
+ },
+ {
+  "text": "Michaels even joked he'd be a trivia answer someday.",
+  "chunks": [
+   [
+    "MICHAELS",
+    2
+   ],
+   [
+    "EVEN JOKED",
+    3
+   ],
+   [
+    "HE'D BE A",
+    3
+   ],
+   [
+    "TRIVIA ANSWER",
+    5
+   ],
+   [
+    "SOMEDAY.",
+    3
+   ]
+  ]
+ },
+ {
+  "text": "Oswald's show hits on February 17.",
+  "chunks": [
+   [
+    "OSWALD'S SHOW",
+    3
+   ],
+   [
+    "HITS ON",
+    2
+   ],
+   [
+    "FEBRUARY 17.",
+    7
+   ]
+  ]
+ },
+ {
+  "text": "So, who won that trade: Disney or NBC?",
+  "chunks": [
+   [
+    "SO, WHO WON",
+    3
+   ],
+   [
+    "THAT TRADE?",
+    2
+   ],
+   [
+    "DISNEY",
+    2
+   ],
+   [
+    "OR NBC?",
+    4
+   ]
+  ]
+ },
+ {
+  "text": "Full breakdown in Sunday's recap.",
+  "chunks": [
+   [
+    "FULL BREAKDOWN",
+    3
+   ],
+   [
+    "IN SUNDAY'S",
+    3
+   ],
+   [
+    "RECAP.",
+    2
+   ]
+  ]
+ }
+]
