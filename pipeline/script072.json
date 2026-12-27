@@ -1,0 +1,304 @@
+[
+ {
+  "text": "The new Angry Birds movie got the series' worst reviews... but audiences did the opposite!",
+  "chunks": [
+   [
+    "THE NEW",
+    2
+   ],
+   [
+    "ANGRY BIRDS MOVIE",
+    5
+   ],
+   [
+    "GOT THE SERIES'",
+    4
+   ],
+   [
+    "WORST REVIEWS...",
+    4
+   ],
+   [
+    "BUT AUDIENCES",
+    4
+   ],
+   [
+    "DID THE",
+    2
+   ],
+   [
+    "OPPOSITE!",
+    4
+   ]
+  ]
+ },
+ {
+  "text": "And get this... the last one was the best-reviewed video game movie ever, at the time!",
+  "chunks": [
+   [
+    "AND GET THIS...",
+    4
+   ],
+   [
+    "THE LAST ONE",
+    3
+   ],
+   [
+    "WAS THE",
+    2
+   ],
+   [
+    "BEST-REVIEWED",
+    4
+   ],
+   [
+    "VIDEO GAME MOVIE",
+    5
+   ],
+   [
+    "EVER,",
+    2
+   ],
+   [
+    "AT THE TIME!",
+    3
+   ]
+  ]
+ },
+ {
+  "text": "This one is sitting in the 20s. It's cooked... or is it?",
+  "chunks": [
+   [
+    "THIS ONE",
+    2
+   ],
+   [
+    "IS SITTING",
+    3
+   ],
+   [
+    "IN THE 20S.",
+    4
+   ],
+   [
+    "IT'S COOKED...",
+    4
+   ],
+   [
+    "OR IS IT?",
+    4
+   ]
+  ]
+ },
+ {
+  "text": "Part two had around 72 percent on Rotten Tomatoes. Even the first one got 44.",
+  "chunks": [
+   [
+    "PART TWO",
+    2
+   ],
+   [
+    "HAD AROUND",
+    3
+   ],
+   [
+    "72%",
+    6
+   ],
+   [
+    "ON ROTTEN",
+    3
+   ],
+   [
+    "TOMATOES.",
+    3
+   ],
+   [
+    "EVEN THE",
+    3
+   ],
+   [
+    "FIRST ONE",
+    2
+   ],
+   [
+    "GOT 44%.",
+    5
+   ]
+  ]
+ },
+ {
+  "text": "But CinemaScore polls people leaving the theater... and they gave it an A minus!",
+  "chunks": [
+   [
+    "BUT CINEMASCORE",
+    5
+   ],
+   [
+    "POLLS PEOPLE",
+    3
+   ],
+   [
+    "LEAVING",
+    2
+   ],
+   [
+    "THE THEATER...",
+    4
+   ],
+   [
+    "AND THEY",
+    2
+   ],
+   [
+    "GAVE IT",
+    2
+   ],
+   [
+    "AN A-MINUS!",
+    5
+   ]
+  ]
+ },
+ {
+  "text": "The first two only got a B plus, so that's the best grade yet. No cap!",
+  "chunks": [
+   [
+    "THE FIRST TWO",
+    3
+   ],
+   [
+    "ONLY GOT",
+    3
+   ],
+   [
+    "A B-PLUS,",
+    4
+   ],
+   [
+    "SO THAT'S",
+    2
+   ],
+   [
+    "THE BEST",
+    2
+   ],
+   [
+    "GRADE YET.",
+    2
+   ],
+   [
+    "NO CAP!",
+    3
+   ]
+  ]
+ },
+ {
+  "text": "The catch? It opened under 20 million dollars in 5 days. The first one made 38 million in just 3!",
+  "chunks": [
+   [
+    "THE CATCH?",
+    3
+   ],
+   [
+    "IT OPENED",
+    3
+   ],
+   [
+    "UNDER",
+    2
+   ],
+   [
+    "$20 MILLION",
+    6
+   ],
+   [
+    "IN 5 DAYS.",
+    4
+   ],
+   [
+    "THE FIRST ONE",
+    3
+   ],
+   [
+    "MADE",
+    1
+   ],
+   [
+    "$38 MILLION",
+    5
+   ],
+   [
+    "IN JUST 3!",
+    4
+   ]
+  ]
+ },
+ {
+  "text": "The people who went lowkey loved it... but a lot of people stayed home.",
+  "chunks": [
+   [
+    "THE PEOPLE",
+    3
+   ],
+   [
+    "WHO WENT",
+    2
+   ],
+   [
+    "LOWKEY LOVED IT...",
+    6
+   ],
+   [
+    "BUT A LOT",
+    3
+   ],
+   [
+    "OF PEOPLE",
+    3
+   ],
+   [
+    "STAYED HOME.",
+    3
+   ]
+  ]
+ },
+ {
+  "text": "So, seeing it in theaters, or waiting for streaming?",
+  "chunks": [
+   [
+    "SO, SEEING IT",
+    4
+   ],
+   [
+    "IN THEATERS,",
+    4
+   ],
+   [
+    "OR WAITING",
+    3
+   ],
+   [
+    "FOR STREAMING?",
+    4
+   ]
+  ]
+ },
+ {
+  "text": "Full breakdown in Sunday's recap.",
+  "chunks": [
+   [
+    "FULL BREAKDOWN",
+    3
+   ],
+   [
+    "IN SUNDAY'S",
+    3
+   ],
+   [
+    "RECAP.",
+    2
+   ]
+  ]
+ }
+]
