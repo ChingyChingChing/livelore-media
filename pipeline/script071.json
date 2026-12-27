@@ -1,0 +1,271 @@
+[
+ {
+  "text": "Frankenstein's monster has been free to use for ages... but his famous face wasn't!",
+  "chunks": [
+   [
+    "FRANKENSTEIN'S",
+    4
+   ],
+   [
+    "MONSTER",
+    2
+   ],
+   [
+    "HAS BEEN FREE",
+    3
+   ],
+   [
+    "TO USE FOR AGES...",
+    5
+   ],
+   [
+    "BUT HIS",
+    2
+   ],
+   [
+    "FAMOUS FACE",
+    3
+   ],
+   [
+    "WASN'T!",
+    2
+   ]
+  ]
+ },
+ {
+  "text": "And get this: the flat head and the neck bolts aren't even in the book!",
+  "chunks": [
+   [
+    "AND GET THIS:",
+    3
+   ],
+   [
+    "THE FLAT HEAD",
+    3
+   ],
+   [
+    "AND THE",
+    2
+   ],
+   [
+    "NECK BOLTS",
+    2
+   ],
+   [
+    "AREN'T EVEN",
+    3
+   ],
+   [
+    "IN THE BOOK!",
+    3
+   ]
+  ]
+ },
+ {
+  "text": "A Universal makeup artist cooked up that look for the 1931 movie.",
+  "chunks": [
+   [
+    "A UNIVERSAL",
+    5
+   ],
+   [
+    "MAKEUP ARTIST",
+    4
+   ],
+   [
+    "COOKED UP",
+    2
+   ],
+   [
+    "THAT LOOK",
+    2
+   ],
+   [
+    "FOR THE",
+    2
+   ],
+   [
+    "1931 MOVIE.",
+    7
+   ]
+  ]
+ },
+ {
+  "text": "But in the US, its copyright runs out after 95 years. So on January 1st? His face is free!",
+  "chunks": [
+   [
+    "BUT IN THE US,",
+    5
+   ],
+   [
+    "ITS COPYRIGHT",
+    4
+   ],
+   [
+    "RUNS OUT",
+    2
+   ],
+   [
+    "AFTER 95 YEARS.",
+    5
+   ],
+   [
+    "SO ON",
+    2
+   ],
+   [
+    "JANUARY 1ST?",
+    5
+   ],
+   [
+    "HIS FACE",
+    2
+   ],
+   [
+    "IS FREE!",
+    2
+   ]
+  ]
+ },
+ {
+  "text": "Dracula's going free too, the 1931 one with Bela Lugosi. Lowkey a gift for indie horror.",
+  "chunks": [
+   [
+    "DRACULA'S",
+    3
+   ],
+   [
+    "GOING FREE TOO,",
+    4
+   ],
+   [
+    "THE 1931 ONE",
+    7
+   ],
+   [
+    "WITH BELA LUGOSI.",
+    6
+   ],
+   [
+    "LOWKEY A GIFT",
+    4
+   ],
+   [
+    "FOR INDIE HORROR.",
+    6
+   ]
+  ]
+ },
+ {
+  "text": "The catch? Only the originals go free. His Bride, with the lightning bolt hair? Locked until 2031!",
+  "chunks": [
+   [
+    "THE CATCH?",
+    2
+   ],
+   [
+    "ONLY THE ORIGINALS",
+    7
+   ],
+   [
+    "GO FREE.",
+    2
+   ],
+   [
+    "HIS BRIDE,",
+    2
+   ],
+   [
+    "WITH THE",
+    2
+   ],
+   [
+    "LIGHTNING BOLT",
+    3
+   ],
+   [
+    "HAIR?",
+    1
+   ],
+   [
+    "LOCKED UNTIL",
+    4
+   ],
+   [
+    "2031!",
+    5
+   ]
+  ]
+ },
+ {
+  "text": "And Universal keeps its trademarks, so you can't pretend yours is official, no cap.",
+  "chunks": [
+   [
+    "AND UNIVERSAL",
+    5
+   ],
+   [
+    "KEEPS ITS",
+    2
+   ],
+   [
+    "TRADEMARKS,",
+    2
+   ],
+   [
+    "SO YOU CAN'T",
+    3
+   ],
+   [
+    "PRETEND YOURS",
+    3
+   ],
+   [
+    "IS OFFICIAL,",
+    4
+   ],
+   [
+    "NO CAP.",
+    2
+   ]
+  ]
+ },
+ {
+  "text": "So what's his first new movie: horror, or rom-com?",
+  "chunks": [
+   [
+    "SO WHAT'S HIS",
+    3
+   ],
+   [
+    "FIRST NEW MOVIE:",
+    4
+   ],
+   [
+    "HORROR,",
+    2
+   ],
+   [
+    "OR ROM-COM?",
+    3
+   ]
+  ]
+ },
+ {
+  "text": "Full breakdown in Sunday's recap.",
+  "chunks": [
+   [
+    "FULL BREAKDOWN",
+    3
+   ],
+   [
+    "IN SUNDAY'S",
+    3
+   ],
+   [
+    "RECAP.",
+    2
+   ]
+  ]
+ }
+]
