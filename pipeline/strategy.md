@@ -10,25 +10,28 @@ the task instructions (2-source fact checks, no criminal-allegation stories, ori
 Data source: python3 pipeline/yt_analytics.py (YouTube Analytics API: per-video views, engaged views, avg view
 duration, retention curves). Metricool stats are no longer needed.
 
-Last updated: 2026-12-24 (Thursday review; YouTube data runs to Dec 21, ~3 days lag; #58 and #60 have public counts
-only, #57 has one partial day, #59 and #61 are NOT on YouTube, see Publishing check). TikTok / Facebook / Instagram
-numbers come from Metricool brand 7924744 and are saved in platform_log.csv.
+Last updated: 2026-12-28 (Monday review; YouTube data runs to Dec 25, ~3 days lag; #66-#69 have public counts only;
+#59, #61 and #63 are NOT on YouTube, see Publishing check). TikTok / Facebook / Instagram numbers come from Metricool
+brand 7924744 and are saved in platform_log.csv.
 
-## Latest numbers (Thursday review 2026-12-24, YouTube data to Dec 21)
-- YouTube: Dec 19-21 had 4,426 views (1,637, 1,594, 1,195). Dec 15-21 9,047 views (+42% on Dec 8-14's 6,390).
-  Public lifetime 31,680 (+3,644 since Monday). Subs 8 (no change since Monday; Dec 19-21 shows 2 gained, 1 lost).
-- Cross-posts since Dec 10 (27 Shorts, #34-#60): TikTok 25,911 views (+~5,100 since Monday), 4 followers (+0);
-  Facebook 5,541 (+~1,300), 0 followers; Instagram 2,963 (+~800), 0 followers.
-- Best: #52 South Park (contradiction, 1.18, cut, 19:00): 1,234 views, 64% stayed, 53% retention, +1 sub, Instagram
-  skip rate 27% (best ever), 1,606 on TikTok. Famous name + absurd reversal, fully clear in line 1.
-- Worst: #53 Cameron Diaz (contradiction, 1.18, continuous, 10:00): 356 views, 33% stayed, 36% retention; steepest
-  drop 21 pts at 5.9 s, inside sentence 2 (a list of Netflix numbers). Instagram skip 59%.
-- Slot: 10:00 #53 356, #55 645, #57 960 (public); 19:00 since #52: 1,234, 1,040, 680, 958 (#58 public). Evening leads,
-  3 vs 4 Shorts. #59 and #61 got zero at 10:00 because the upload failed.
-- Speed (from #52, too early): 1.18 #52, #53, #56 stayed 64/33/43%, retention 53/36/53%; 1.26 #54, #55 stayed
-  57/56%, retention 50/43%. No call.
-- Instagram skip rate #55-#60: 51-66%, median ~56%; worst #59 James Bond 66%.
-- Projection: Dec 15-21 pace (~1,292/day) = ~116,000 Shorts views per 90 days (1.2% of 10M). Subs 8 of 1,000.
+## Latest numbers (Monday review 2026-12-28, YouTube data to Dec 25)
+- YouTube: Dec 22-25 had 5,101 views (1,817, 264, 1,574, 1,446). Dec 19-25 9,504 views (+33% on Dec 12-18's 7,152),
+  engaged views 5,034 (+51%). Public lifetime ~38,650 (+~6,970 since Thursday). Subs 13 (was 8 on Thursday; the daily
+  report explains only +1 of that so far, the rest falls in the lag, so we can't say which Short earned them yet).
+- Cross-posts #34-#68: TikTok 34,773 views (+8,862 since Thursday), 6 followers (+2); Facebook 7,465 (+1,924),
+  0 followers; Instagram 3,932 (+969), 0 followers.
+- Best: #62 My Hero Academia (contradiction, 1.26, continuous, 19:00): 1,522 public views = most-viewed Short so far,
+  60% stayed, 51% retention, +1 sub, Instagram skip 48%. Known franchise + "ended twice... coming back" in line 1.
+- Worst with data: #60 Megabonk (contradiction, 1.18, cut, 19:00): 174 views, 25% stayed, 37% retention; loses 24 pts at
+  4.5 s, on the last words of sentence 1, which already gave the whole answer ("...who hid it on purpose!") about a
+  person and game most people don't know. Both existing topic/open-loop rules apply; no new rule needed.
+- Speed so far (from #52): 1.18 7 Shorts, 51% stayed, 53% retention, 3-11 s loss 47; 1.26 4 Shorts, 56%, 51%, 48. A tie.
+- Slot (public views, from #48): 07:00 #49 1,213, #51 576, #67 1,035, #69 55 after half a day; 10:00 median 810 (4);
+  19:00 median 1,048 (11). Evening still leads, the gap is smaller than in mid-December.
+- Asia-angle vs global (from #34): 6 Shorts median 1,097 public views vs 27 Shorts 686. Those 6 are big names (BTS, Zelda,
+  My Hero Academia...). The owner's quota stays; use the 3 Asia places on franchises known worldwide.
+- Instagram skip rate #59-#68: 36-67%, median 57%. Best #61 Emily in Paris 36%, worst #64 Tarantino 67%.
+- Projection: Dec 19-25 pace (~1,358/day) = ~122,000 Shorts views per 90 days (1.2% of 10M). Subs 13 of 1,000.
 
 ## Topics
 OWNER INSTRUCTION (2026-11-27): this is a WORLDWIDE pop culture channel. The Asia angle is a flavour, not the default.
@@ -88,6 +91,10 @@ Recent runs drifted: 12 of the last 14 Shorts were logged Asia-angle and 2 of th
   WARN. (It flags #14, #19, #20, #22 and #25 openings; it passes #23 and #24.)
 - Sentence 2 (soft rule, 2026-12-10): open with "And get this..." + a concrete second fact, as on #29 and #31
   (3-11 s loss 36 and 28 pts vs 40-62 on #24-#28). Only 2 Shorts of evidence: a default, not a ban on others.
+- QUEUED TEST (starts when the speed test closes, never more than two tests at once): every Short from #29 to #73
+  (45 of 45) opens sentence 2 with "And get this...", and on 14 of the 15 Shorts with a curve since #48 the steepest
+  1-second drop (8-21 pts) is inside that sentence. The phrase itself carries no fact. Arms: keep it vs start
+  sentence 2 straight on the fact ("It's a brand new movie, with a story that was never in the manga!"). Until then keep it.
 - No empty teases. Every tension line must carry a concrete fact. "But not how you think!" (#27) lost 25 pts in 2 s.
 - From Short 66 there is NO scene change at ~5 s: sentence 2 stays in the hook scene and gets its gold pill (and an
   optional slow push-in). The first cut is at ST[2] (see Opening cut).
@@ -115,6 +122,9 @@ Recent runs drifted: 12 of the last 14 Shorts were logged Asia-angle and 2 of th
   Shorts already made (#34, #36 long) stay as they are. Log the real length_s.
 - For a ~35-40 s Short: one hook line, 3-4 fact beats, one payoff, one short CTA. Cut context, not facts or sourcing.
 
+- REMINDER 2026-12-28: lengths have crept up: #58-#60 38.7-39.6 s, #65-#69 43.1-44.1 s, #73 45.2 s (over the hard limit).
+  Aim for 38-42 s: if the voice file is over 42 s, cut one fact sentence and re-voice before rendering.
+
 ## Tone
 - OWNER INSTRUCTION (2026-11-10): scripts should be more casual, with Gen Z / Gen Alpha slang (e.g. "no cap", "lowkey", "it's giving", "cooked", "locked in", "rizz", "the vibes", "W / L", "bet", "ate", "fr"). Sound like a friend telling the story, not a news anchor.
 - Keep it natural: 2-4 slang terms per Short, never forced, and don't use slang that mocks people or sits awkwardly on serious stories (e.g. deaths, tragedies). Facts, "reportedly" wording and the fact-check rules stay exactly as strict as before.
@@ -134,6 +144,9 @@ Recent runs drifted: 12 of the last 14 Shorts were logged Asia-angle and 2 of th
   continuous and one cut opening, every 4 Shorts. Judge on #52+ only (plus evening Shorts #44, #46, #48, #50 as a
   side check) by the 3-11 s loss, retention % and stayed %, at ~5 Shorts per arm. Original reason: on every curve
   the steepest drop is at 4-5.5 s; a faster read gets to the second fact sooner.
+- 2026-12-28: still open. 7 Shorts at 1.18, only 4 at 1.26 (#59 and #63 were 1.26 and never reached YouTube). All
+  measures tie so far. #66 and #67 (both 1.26) should have data on Thursday: close it then; if it is still a tie, pick
+  1.18 (clearer speech, one sentence less to write).
 - Allowed band 1.10-1.32; the weekly task picks within it by data only.
 - Hit the length target by adding or cutting a sentence, not by changing speed (a 1.26 Short needs ~1 more
   sentence to reach 35-40 s).
@@ -170,7 +183,12 @@ Recent runs drifted: 12 of the last 14 Shorts were logged Asia-angle and 2 of th
   mod 4 = 1 or 2 (66, 69, 70, 73, ...): FOLLOW ending. Keep the question line, then replace the recap line with
   "Follow, I break down one of these every morning and night." (max ~3 s spoken, no begging, same wording every time).
   mod 4 = 0 or 3 (67, 68, 71, 72, ...): RECAP ending as now.
-- Log it in the shorts_log.csv topic text as "ending: follow" or "ending: recap".
+- CHANGED 2026-12-28, first Short not yet scripted (#74) onward: the mod 4 = 0 or 3 arm drops the recap line and ends on the
+  question ("ending: question"). Why: the channel has 63 uploads and none is a Sunday recap (longest is 57 s), so "Full
+  breakdown in Sunday's recap" promises something viewers can't find. Do not say or show the recap line again until
+  weekly recaps are really published. #67, #68, #71, #72 (already made) stay as "recap" and are read separately.
+  #66 and #69 (follow) have no curve data yet.
+- Log it in the shorts_log.csv topic text as "ending: follow" or "ending: question".
 - Judge on net subs per 1,000 views and on retention over the last 4 s. Subs are so rare (~1 per 4,000 views) that 5
   Shorts per arm cannot settle it: read the end-of-curve loss at 5 per arm (drop the follow line if it clearly costs
   viewers), and judge subs only at ~10+ per arm.
@@ -190,7 +208,12 @@ Recent runs drifted: 12 of the last 14 Shorts were logged Asia-angle and 2 of th
   the slot is not the cause. Retest 10:00 once uploads are stable.
 - Order of the day stays: the morning Short has the odd number, the evening Short the even number.
 
+- 2026-12-28: 07:00 kept. All four uploads since #66 worked (07:00 #67 and #69, 19:00 #66 and #68); #67 has 1,035 views.
+
 ## Publishing check (not a strategy change)
+- 2026-12-28: Short 63 (Clint Eastwood, Dec 25 10:00) also FAILED on YouTube with the same quota error: 3 of the 4 uploads
+  at 10:00 from Dec 23 to 26 failed (#59, #61, #63; #65 worked). No failure since. The three are live elsewhere and not
+  re-posted: owner to decide (#61 did best: 1,130 on TikTok, 36% Instagram skip rate).
 - 2026-12-24: Shorts 59 (James Bond, Dec 23 10:00) and 61 (Emily in Paris, Dec 24 10:00) FAILED on YouTube only.
   Metricool error: "Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day'". The quota
   belongs to a Google project that is not our analytics one (probably Metricool's own). TikTok, Facebook and Instagram
@@ -203,6 +226,12 @@ Recent runs drifted: 12 of the last 14 Shorts were logged Asia-angle and 2 of th
   Short 18 went live late, on Nov 29.
 
 ## Changelog
+- 2026-12-28: Monday review (YouTube to Dec 25; TikTok/FB/IG to Dec 27). YouTube Dec 19-25 9,504 views (+33%), subs 13 (+5
+  since Thursday). (1) Recap ending line dropped from #74 (no recap exists on the channel); that test arm now ends on
+  the question. (2) Length reminder: aim 38-42 s (#73 hit 45.2 s). (3) Queued test: "And get this..." vs straight to the
+  fact (45 of 45 Shorts use it, steepest drop is inside that sentence on 14 of 15). Speed test stays open (7 vs 4 Shorts,
+  tie). Continuous opening confirmed for now (from #46: median 1,048 views and 57% stayed over 9 Shorts vs 630 and 48% over 8
+  cut; 3-11 s loss still tied). Topics, hooks, voice, no-music, slots and render/music/voice code unchanged.
 - 2026-12-24: Thursday review (YouTube to Dec 21; TikTok/FB/IG to Dec 23). YouTube Dec 15-21 9,047 views (+42%), subs 8
   (net 0). (1) Opening-cut test closed: continuous from #66 (median 1,040 vs 574 views, 5 per arm; 3-11 s loss tied, so
   weak evidence). (2) New ending test from #66 (follow line vs recap line, mod 4) because 31,680 views gave 8 subs.

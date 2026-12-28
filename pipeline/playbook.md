@@ -2,7 +2,7 @@
 
 How to make a Short that people watch to the end. The daily task reads this with strategy.md before writing each script.
 strategy.md = what OUR data says (wins when they disagree). playbook.md = what research on short-form video says.
-The weekly task refreshes this file. Last updated: 2026-12-07 (research + our own retention data).
+The weekly task refreshes this file. Last updated: 2026-12-28 (research + our own retention data).
 
 ## What YouTube rewards (how distribution works)
 - Each Short is first shown to a small test audience; if they watch and don't swipe, it is pushed wider. "The audience is the algorithm." (YouTube Shorts lead Todd Sherman, Creator Insider 2023, via OutlierKit; vidIQ 2026)
@@ -43,7 +43,7 @@ The weekly task refreshes this file. Last updated: 2026-12-07 (research + our ow
 ## Ending and loop
 - End fast after the payoff; the last line can flow back into the first (loops count as views and signal rewatch value).
 - Loop rate, swipe-away rate and shares are named by vendor guides as top Shorts signals; YouTube has not published a ranking of signals, so treat this as opinion. (Fliki; dev.to; YouTube has "never published a detailed breakdown")
-- Keep one question CTA ("Remake or original?") to invite comments; keep "Full breakdown in Sunday's recap".
+- Keep one question CTA ("Remake or original?") to invite comments. (The "Sunday's recap" line was dropped 2026-12-28: no recap exists yet.)
 - Set each Short's related video to the latest long recap once those exist. (vidIQ)
 
 ## Length limit and YPP routes (checked 2026-11-09)
@@ -123,6 +123,23 @@ The weekly task refreshes this file. Last updated: 2026-12-07 (research + our ow
   reel ~200-350 views with 1-5 s watch time. Instagram skip rate best when line 1 is a famous name + twist (#52 27%,
   #49 37%), worst when the first frame is a word most viewers can't read (#50 kanji, 76%).
 
+## Research update 2026-12-28 (read from search summaries, not full articles; mostly vendor blogs, nothing dated December)
+- Shorts: guides disagree on the retention bar (one says 60%+ watched, another ~50% for 30-60 s Shorts) and on whether
+  ranking uses swipe rate or watch time per impression. No YouTube source for either: UNVERIFIED. Our median (~50%) is
+  near the lower bar. Shared advice: show the hook in the first frame, make each Short a complete thought.
+  Sources: vidIQ https://vidiq.com/blog/post/youtube-shorts-algorithm/ ; Fliki
+  https://fliki.ai/blog/youtube-shorts-algorithm-explained (vendor).
+- Subscribers: no study found that measures an end-of-Short "follow" line against subs gained, so our own ending test is
+  the only evidence we'll get. Metricool's 2026 study: subscribers give ~11% of views, 61% come from the Shorts feed, and
+  only ~7% of channels moved up a size group. Source: https://metricool.com/youtube-trends/ .
+- TikTok/Reels: guides repeat "say what it's about in the first sentence" and "give the payoff early, not setup"; 3-second
+  benchmarks run from 25-30% to 70-80% depending on the vendor, so compare with our own numbers only. UNVERIFIED.
+  Sources: OpusClip https://www.opus.pro/blog/viral-tiktoks-first-3-seconds-2026 ; Nestscale
+  https://nestscale.com/blog/increase-tiktok-hook-rate.html (vendor).
+- Our own cross-platform read (#59-#68): TikTok liked Tarantino/Brad Pitt (1,801), Jumanji (1,398) and Emily in Paris
+  (1,130); YouTube liked My Hero Academia (1,522) and Home Alone (1,195). Tarantino had the worst Instagram skip rate of
+  the group (67%) and still won TikTok, so one platform's skip rate does not predict another's views.
+
 ## Still unknown (needs our own data)
 - ANSWERED 2026-12-14 music: lofi gave no lift (16 Shorts); dropped.
 - Which hook pattern works for our audience (15 Shorts with data: no clear winner yet, nobody_talking_about worst on views); best length (35–40 s vs ~50 s test, 2 Shorts per arm so far); ANSWERED 2026-11-30 voice: bm_george 1.18 (5 Shorts, mean 61% retention vs 38% for am_puck 1.3); Asia-angle vs global (13 of 16 were Asia-angle, too few global to compare); post time.
@@ -131,6 +148,7 @@ The weekly task refreshes this file. Last updated: 2026-12-07 (research + our ow
 - ANSWERED 2026-11-24: our curves drop hardest at ~5–11 s, earlier than the ~16 s study figure (see strategy.md).
 
 ## Changelog
+- 2026-12-28: research update (conflicting retention bars, no data on follow lines, hook benchmarks; unverified) plus cross-platform findings from #59-#68. Recap line removed from the ending advice.
 - 2026-12-21: research update (Shorts seed testing and the 4 s frame claim vs our cut finding, TikTok hook/structure guides, Instagram skip rate and Trial Reels eligibility; vendor numbers marked unverified) plus cross-platform topic findings from #34-#54.
 - 2026-12-14: research update (Shorts swipe-vs-watch-time claims, TikTok new-account advice, Instagram originality rule confirmed; vendor numbers marked unverified) plus first cross-platform findings from our data. Music question answered (no lift from lofi).
 - 2026-12-07: research update (on-screen open loop / pattern interrupt, unverified numbers; warning against unanswered teases; news freshness; metrics to track). Added our finding that the 5-7 s drop persists after the script fix.
