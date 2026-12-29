@@ -1,0 +1,267 @@
+[
+ {
+  "text": "Olivia Rodrigo just lost her number 1 spot... to a singer who died in 1977!",
+  "chunks": [
+   [
+    "OLIVIA RODRIGO",
+    7
+   ],
+   [
+    "JUST LOST",
+    2
+   ],
+   [
+    "HER NO. 1 SPOT...",
+    5
+   ],
+   [
+    "TO A SINGER",
+    4
+   ],
+   [
+    "WHO DIED",
+    2
+   ],
+   [
+    "IN 1977!",
+    7
+   ]
+  ]
+ },
+ {
+  "text": "And get this... his last number 1 album was almost 69 years ago!",
+  "chunks": [
+   [
+    "AND GET THIS...",
+    3
+   ],
+   [
+    "HIS LAST",
+    2
+   ],
+   [
+    "NO. 1 ALBUM",
+    5
+   ],
+   [
+    "WAS ALMOST",
+    3
+   ],
+   [
+    "69 YEARS",
+    4
+   ],
+   [
+    "AGO!",
+    2
+   ]
+  ]
+ },
+ {
+  "text": "And his biggest song? He had to record it twice!",
+  "chunks": [
+   [
+    "AND HIS",
+    2
+   ],
+   [
+    "BIGGEST SONG?",
+    3
+   ],
+   [
+    "HE HAD TO",
+    3
+   ],
+   [
+    "RECORD IT",
+    3
+   ],
+   [
+    "TWICE!",
+    1
+   ]
+  ]
+ },
+ {
+  "text": "Bing Crosby's Ultimate Christmas just topped the Billboard 200, mostly off streaming.",
+  "chunks": [
+   [
+    "BING CROSBY'S",
+    3
+   ],
+   [
+    "ULTIMATE",
+    3
+   ],
+   [
+    "CHRISTMAS",
+    2
+   ],
+   [
+    "JUST TOPPED",
+    2
+   ],
+   [
+    "THE BILLBOARD 200,",
+    6
+   ],
+   [
+    "MOSTLY OFF",
+    3
+   ],
+   [
+    "STREAMING.",
+    2
+   ]
+  ]
+ },
+ {
+  "text": "That's the longest gap between number 1 albums, ever. No cap.",
+  "chunks": [
+   [
+    "THAT'S THE",
+    2
+   ],
+   [
+    "LONGEST GAP",
+    3
+   ],
+   [
+    "BETWEEN",
+    2
+   ],
+   [
+    "NO. 1 ALBUMS,",
+    5
+   ],
+   [
+    "EVER.",
+    2
+   ],
+   [
+    "NO CAP.",
+    2
+   ]
+  ]
+ },
+ {
+  "text": "Holiday albums took 8 of the top 10, so Olivia got cooked by Santa.",
+  "chunks": [
+   [
+    "HOLIDAY ALBUMS",
+    5
+   ],
+   [
+    "TOOK 8",
+    2
+   ],
+   [
+    "OF THE TOP 10,",
+    4
+   ],
+   [
+    "SO OLIVIA",
+    5
+   ],
+   [
+    "GOT COOKED",
+    2
+   ],
+   [
+    "BY SANTA.",
+    3
+   ]
+  ]
+ },
+ {
+  "text": "And that song, White Christmas? It sold so many copies, the master recording wore out!",
+  "chunks": [
+   [
+    "AND THAT SONG,",
+    3
+   ],
+   [
+    "WHITE CHRISTMAS?",
+    3
+   ],
+   [
+    "IT SOLD",
+    2
+   ],
+   [
+    "SO MANY COPIES,",
+    5
+   ],
+   [
+    "THE MASTER",
+    3
+   ],
+   [
+    "RECORDING",
+    3
+   ],
+   [
+    "WORE OUT!",
+    2
+   ]
+  ]
+ },
+ {
+  "text": "So in 1947, he sang it all again... and lowkey, that's the one you usually hear today.",
+  "chunks": [
+   [
+    "SO IN 1947,",
+    7
+   ],
+   [
+    "HE SANG IT",
+    3
+   ],
+   [
+    "ALL AGAIN...",
+    5
+   ],
+   [
+    "AND LOWKEY,",
+    3
+   ],
+   [
+    "THAT'S THE ONE",
+    3
+   ],
+   [
+    "YOU USUALLY",
+    5
+   ],
+   [
+    "HEAR TODAY.",
+    3
+   ]
+  ]
+ },
+ {
+  "text": "So, Christmas songs in January... W, or L?",
+  "chunks": [
+   [
+    "SO, CHRISTMAS",
+    3
+   ],
+   [
+    "SONGS",
+    1
+   ],
+   [
+    "IN JANUARY...",
+    5
+   ],
+   [
+    "W,",
+    3
+   ],
+   [
+    "OR L?",
+    2
+   ]
+  ]
+ }
+]
