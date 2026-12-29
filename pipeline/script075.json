@@ -1,0 +1,283 @@
+[
+ {
+  "text": "Netflix is making a new Twilight show... but it's about to lose all 5 movies!",
+  "chunks": [
+   [
+    "NETFLIX IS MAKING",
+    5
+   ],
+   [
+    "A NEW",
+    2
+   ],
+   [
+    "TWILIGHT SHOW...",
+    3
+   ],
+   [
+    "BUT IT'S ABOUT",
+    4
+   ],
+   [
+    "TO LOSE",
+    2
+   ],
+   [
+    "ALL 5 MOVIES!",
+    4
+   ]
+  ]
+ },
+ {
+  "text": "And get this... in the US, a rival is set to grab them the very same day!",
+  "chunks": [
+   [
+    "AND GET THIS...",
+    3
+   ],
+   [
+    "IN THE US,",
+    4
+   ],
+   [
+    "A RIVAL",
+    3
+   ],
+   [
+    "IS SET TO",
+    3
+   ],
+   [
+    "GRAB THEM",
+    2
+   ],
+   [
+    "THE VERY",
+    3
+   ],
+   [
+    "SAME DAY!",
+    2
+   ]
+  ]
+ },
+ {
+  "text": "And the story behind that new show? It almost never got finished!",
+  "chunks": [
+   [
+    "AND THE STORY",
+    4
+   ],
+   [
+    "BEHIND THAT",
+    3
+   ],
+   [
+    "NEW SHOW?",
+    2
+   ],
+   [
+    "IT ALMOST",
+    3
+   ],
+   [
+    "NEVER GOT",
+    3
+   ],
+   [
+    "FINISHED!",
+    2
+   ]
+  ]
+ },
+ {
+  "text": "On January 1st, the whole saga leaves Netflix in the US... and Hulu already has it listed.",
+  "chunks": [
+   [
+    "ON JANUARY 1ST,",
+    6
+   ],
+   [
+    "THE WHOLE SAGA",
+    4
+   ],
+   [
+    "LEAVES NETFLIX",
+    3
+   ],
+   [
+    "IN THE US...",
+    4
+   ],
+   [
+    "AND HULU",
+    3
+   ],
+   [
+    "ALREADY HAS",
+    4
+   ],
+   [
+    "IT LISTED.",
+    3
+   ]
+  ]
+ },
+ {
+  "text": "And when they hit Netflix in 2021, they ate up the entire top 5!",
+  "chunks": [
+   [
+    "AND WHEN THEY",
+    3
+   ],
+   [
+    "HIT NETFLIX",
+    3
+   ],
+   [
+    "IN 2021,",
+    6
+   ],
+   [
+    "THEY ATE UP",
+    3
+   ],
+   [
+    "THE ENTIRE",
+    4
+   ],
+   [
+    "TOP 5!",
+    2
+   ]
+  ]
+ },
+ {
+  "text": "The new show, Midnight Sun, is animated, and tells Edward's side.",
+  "chunks": [
+   [
+    "THE NEW SHOW,",
+    3
+   ],
+   [
+    "MIDNIGHT SUN,",
+    3
+   ],
+   [
+    "IS ANIMATED,",
+    5
+   ],
+   [
+    "AND TELLS",
+    2
+   ],
+   [
+    "EDWARD'S SIDE.",
+    3
+   ]
+  ]
+ },
+ {
+  "text": "But in 2008, a draft of that book leaked online, and author Stephenie Meyer was so upset, she stopped writing it.",
+  "chunks": [
+   [
+    "BUT IN 2008,",
+    6
+   ],
+   [
+    "A DRAFT",
+    2
+   ],
+   [
+    "OF THAT BOOK",
+    3
+   ],
+   [
+    "LEAKED ONLINE,",
+    3
+   ],
+   [
+    "AND AUTHOR",
+    3
+   ],
+   [
+    "STEPHENIE MEYER",
+    5
+   ],
+   [
+    "WAS SO UPSET,",
+    4
+   ],
+   [
+    "SHE STOPPED",
+    2
+   ],
+   [
+    "WRITING IT.",
+    3
+   ]
+  ]
+ },
+ {
+  "text": "It took 12 years to come out! Now it has 2 seasons, but no release date. Lowkey, bring snacks.",
+  "chunks": [
+   [
+    "IT TOOK",
+    2
+   ],
+   [
+    "12 YEARS",
+    2
+   ],
+   [
+    "TO COME OUT!",
+    3
+   ],
+   [
+    "NOW IT HAS",
+    3
+   ],
+   [
+    "2 SEASONS,",
+    3
+   ],
+   [
+    "BUT NO",
+    2
+   ],
+   [
+    "RELEASE DATE.",
+    3
+   ],
+   [
+    "LOWKEY,",
+    2
+   ],
+   [
+    "BRING SNACKS.",
+    2
+   ]
+  ]
+ },
+ {
+  "text": "So, be honest: Team Edward, or Team Jacob?",
+  "chunks": [
+   [
+    "SO, BE HONEST:",
+    4
+   ],
+   [
+    "TEAM EDWARD,",
+    3
+   ],
+   [
+    "OR TEAM",
+    2
+   ],
+   [
+    "JACOB?",
+    2
+   ]
+  ]
+ }
+]
