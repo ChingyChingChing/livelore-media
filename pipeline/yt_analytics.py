@@ -14,7 +14,8 @@ Writes:
                               likes / comments / shares for each Short (matched by video ID)
 YouTube data lags ~2 days. Uses only the standard library.
 """
-import csv, datetime as dt, json, os, re, sys, urllib.parse, urllib.request
+import csv, datetime as dt, json, os, re, sys, urllib.error, urllib.parse, urllib.request
+from concurrent.futures import ThreadPoolExecutor
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 START = "2026-11-07"
@@ -93,14 +94,15 @@ def main():
     per_video = report(tok, startDate=START, endDate=end, dimensions="video", sort="-views", maxResults=200,
                        metrics="views,engagedViews,estimatedMinutesWatched,averageViewDuration,"
                                "averageViewPercentage,likes,comments,shares,subscribersGained")
-    curves = {}
-    for vid in vids:
+    def curve(vid):
         try:
             rows = report(tok, startDate=START, endDate=end, dimensions="elapsedVideoTimeRatio",
                           metrics="audienceWatchRatio,relativeRetentionPerformance", filters=f"video=={vid}")
-            curves[vid] = [[r["elapsedVideoTimeRatio"], r["audienceWatchRatio"], r.get("relativeRetentionPerformance")] for r in rows]
+            return [[r["elapsedVideoTimeRatio"], r["audienceWatchRatio"], r.get("relativeRetentionPerformance")] for r in rows]
         except SystemExit as e:
-            curves[vid] = str(e)
+            return str(e)
+    with ThreadPoolExecutor(max_workers=6) as pool:  # one request per video; a few at a time
+        curves = dict(zip(vids, pool.map(curve, vids)))
     out = {"pulled_at": dt.datetime.now(dt.timezone.utc).isoformat(), "channel": stats, "videos": vids,
            "by_day": by_day, "per_video": per_video, "retention_curves": curves}
     json.dump(out, open(os.path.join(HERE, "yt_stats.json"), "w"), indent=1, ensure_ascii=False)
