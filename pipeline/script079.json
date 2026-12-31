@@ -1,0 +1,299 @@
+[
+ {
+  "text": "Steam just got a record 36,000 new games in one year... but players barely touched them!",
+  "chunks": [
+   [
+    "STEAM JUST GOT",
+    3
+   ],
+   [
+    "A RECORD",
+    3
+   ],
+   [
+    "36,000",
+    5
+   ],
+   [
+    "NEW GAMES",
+    2
+   ],
+   [
+    "IN ONE YEAR...",
+    3
+   ],
+   [
+    "BUT PLAYERS",
+    3.5
+   ],
+   [
+    "BARELY",
+    2
+   ],
+   [
+    "TOUCHED THEM!",
+    2.5
+   ]
+  ]
+ },
+ {
+  "text": "And get this... that's almost 100 new games, every single day!",
+  "chunks": [
+   [
+    "AND GET THIS...",
+    4
+   ],
+   [
+    "THAT'S ALMOST",
+    3
+   ],
+   [
+    "100",
+    3
+   ],
+   [
+    "NEW GAMES,",
+    2.5
+   ],
+   [
+    "EVERY",
+    2
+   ],
+   [
+    "SINGLE DAY!",
+    3
+   ]
+  ]
+ },
+ {
+  "text": "And the typical player? They only launched 4 games all year!",
+  "chunks": [
+   [
+    "AND THE",
+    2
+   ],
+   [
+    "TYPICAL PLAYER?",
+    5.5
+   ],
+   [
+    "THEY ONLY",
+    3
+   ],
+   [
+    "LAUNCHED",
+    1.5
+   ],
+   [
+    "4 GAMES",
+    2
+   ],
+   [
+    "ALL YEAR!",
+    2.5
+   ]
+  ]
+ },
+ {
+  "text": "Steam's own numbers say just 10% of playtime in 2026 went to games from 2026.",
+  "chunks": [
+   [
+    "STEAM'S OWN",
+    2
+   ],
+   [
+    "NUMBERS SAY",
+    3
+   ],
+   [
+    "JUST 10%",
+    4
+   ],
+   [
+    "OF PLAYTIME",
+    3
+   ],
+   [
+    "IN 2026",
+    6
+   ],
+   [
+    "WENT TO",
+    2
+   ],
+   [
+    "GAMES FROM",
+    2
+   ],
+   [
+    "2026.",
+    5
+   ]
+  ]
+ },
+ {
+  "text": "So what was everybody locked in on? Lowkey... old stuff.",
+  "chunks": [
+   [
+    "SO WHAT WAS",
+    3
+   ],
+   [
+    "EVERYBODY",
+    4
+   ],
+   [
+    "LOCKED IN ON?",
+    4
+   ],
+   [
+    "LOWKEY...",
+    3
+   ],
+   [
+    "OLD STUFF.",
+    2.5
+   ]
+  ]
+ },
+ {
+  "text": "Almost half of all playtime went to games that are at least 8 years old!",
+  "chunks": [
+   [
+    "ALMOST HALF",
+    3
+   ],
+   [
+    "OF ALL",
+    2
+   ],
+   [
+    "PLAYTIME",
+    2
+   ],
+   [
+    "WENT TO GAMES",
+    3
+   ],
+   [
+    "THAT ARE",
+    2
+   ],
+   [
+    "AT LEAST",
+    2
+   ],
+   [
+    "8 YEARS OLD!",
+    3.5
+   ]
+  ]
+ },
+ {
+  "text": "Meanwhile, most of the new ones don't even have 10 reviews. They got cooked.",
+  "chunks": [
+   [
+    "MEANWHILE,",
+    3
+   ],
+   [
+    "MOST OF THE",
+    3
+   ],
+   [
+    "NEW ONES",
+    2
+   ],
+   [
+    "DON'T EVEN",
+    3
+   ],
+   [
+    "HAVE 10",
+    2
+   ],
+   [
+    "REVIEWS.",
+    2.5
+   ],
+   [
+    "THEY GOT",
+    2
+   ],
+   [
+    "COOKED.",
+    1.5
+   ]
+  ]
+ },
+ {
+  "text": "But here's the catch: old doesn't mean dead. Games like Dota 2 and PUBG count as old, and they still get updates.",
+  "chunks": [
+   [
+    "BUT HERE'S",
+    2
+   ],
+   [
+    "THE CATCH",
+    2.5
+   ],
+   [
+    "OLD DOESN'T",
+    3
+   ],
+   [
+    "MEAN DEAD.",
+    3
+   ],
+   [
+    "GAMES LIKE",
+    2
+   ],
+   [
+    "DOTA 2",
+    3
+   ],
+   [
+    "AND PUBG",
+    3
+   ],
+   [
+    "COUNT AS OLD,",
+    3.5
+   ],
+   [
+    "AND THEY",
+    2
+   ],
+   [
+    "STILL GET",
+    2
+   ],
+   [
+    "UPDATES.",
+    2.5
+   ]
+  ]
+ },
+ {
+  "text": "So, be honest: what's the oldest game you still play?",
+  "chunks": [
+   [
+    "SO, BE HONEST",
+    4.5
+   ],
+   [
+    "WHAT'S THE",
+    2
+   ],
+   [
+    "OLDEST GAME",
+    3
+   ],
+   [
+    "YOU STILL PLAY?",
+    3
+   ]
+  ]
+ }
+]
