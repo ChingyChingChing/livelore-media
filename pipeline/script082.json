@@ -1,0 +1,280 @@
+[
+ {
+  "text": "Spider-Man was the biggest movie of 2026... but the real winner was Zendaya!",
+  "chunks": [
+   [
+    "SPIDER-MAN",
+    3.0
+   ],
+   [
+    "WAS THE",
+    1.5
+   ],
+   [
+    "BIGGEST MOVIE",
+    4.0
+   ],
+   [
+    "OF 2026...",
+    6.0
+   ],
+   [
+    "BUT THE REAL",
+    3.0
+   ],
+   [
+    "WINNER WAS",
+    3.0
+   ],
+   [
+    "ZENDAYA!",
+    3.5
+   ]
+  ]
+ },
+ {
+  "text": "She's in the top 2 movies of the year, and that's only half of it!",
+  "chunks": [
+   [
+    "SHE'S IN",
+    2.0
+   ],
+   [
+    "THE TOP 2",
+    3.0
+   ],
+   [
+    "MOVIES",
+    2.0
+   ],
+   [
+    "OF THE YEAR,",
+    2.5
+   ],
+   [
+    "AND THAT'S",
+    2.0
+   ],
+   [
+    "ONLY HALF",
+    3.0
+   ],
+   [
+    "OF IT!",
+    2.0
+   ]
+  ]
+ },
+ {
+  "text": "Number 1, Spider-Man: Brand New Day. Over 2.5 billion dollars!",
+  "chunks": [
+   [
+    "NUMBER 1,",
+    3.5
+   ],
+   [
+    "SPIDER-MAN:",
+    3.0
+   ],
+   [
+    "BRAND NEW DAY.",
+    3.5
+   ],
+   [
+    "OVER",
+    2.0
+   ],
+   [
+    "$2.5 BILLION!",
+    7.0
+   ]
+  ]
+ },
+ {
+  "text": "Number 2, The Odyssey, 1.8 billion. And she plays a literal goddess!",
+  "chunks": [
+   [
+    "NUMBER 2,",
+    3.5
+   ],
+   [
+    "THE ODYSSEY,",
+    4.0
+   ],
+   [
+    "$1.8 BILLION.",
+    5.5
+   ],
+   [
+    "AND SHE PLAYS",
+    3.0
+   ],
+   [
+    "A LITERAL",
+    3.5
+   ],
+   [
+    "GODDESS!",
+    2.5
+   ]
+  ]
+ },
+ {
+  "text": "Then add Dune: Part Three, and The Drama, a lowkey smaller hit.",
+  "chunks": [
+   [
+    "THEN ADD",
+    2.0
+   ],
+   [
+    "DUNE:",
+    1.5
+   ],
+   [
+    "PART THREE,",
+    3.0
+   ],
+   [
+    "AND",
+    1.0
+   ],
+   [
+    "THE DRAMA,",
+    3.0
+   ],
+   [
+    "A LOWKEY",
+    3.0
+   ],
+   [
+    "SMALLER HIT.",
+    3.0
+   ]
+  ]
+ },
+ {
+  "text": "The total? 4 movies, about 4.8 billion dollars. She ate!",
+  "chunks": [
+   [
+    "THE TOTAL?",
+    3.5
+   ],
+   [
+    "4 MOVIES,",
+    3.5
+   ],
+   [
+    "ABOUT",
+    2.0
+   ],
+   [
+    "$4.8 BILLION.",
+    6.5
+   ],
+   [
+    "SHE ATE!",
+    2.5
+   ]
+  ]
+ },
+ {
+  "text": "But the catch? Tom Holland is in both of those top 2 movies too!",
+  "chunks": [
+   [
+    "BUT THE CATCH?",
+    4.0
+   ],
+   [
+    "TOM HOLLAND",
+    3.0
+   ],
+   [
+    "IS IN BOTH",
+    3.0
+   ],
+   [
+    "OF THOSE",
+    2.0
+   ],
+   [
+    "TOP 2 MOVIES",
+    4.0
+   ],
+   [
+    "TOO!",
+    1.5
+   ]
+  ]
+ },
+ {
+  "text": "And Avengers: Doomsday is closing in on second place, fast.",
+  "chunks": [
+   [
+    "AND AVENGERS:",
+    4.0
+   ],
+   [
+    "DOOMSDAY",
+    2.0
+   ],
+   [
+    "IS CLOSING IN",
+    4.0
+   ],
+   [
+    "ON SECOND PLACE,",
+    4.0
+   ],
+   [
+    "FAST.",
+    2.0
+   ]
+  ]
+ },
+ {
+  "text": "So who won 2026, Zendaya or Tom?",
+  "chunks": [
+   [
+    "SO WHO WON",
+    3.0
+   ],
+   [
+    "2026,",
+    5.0
+   ],
+   [
+    "ZENDAYA",
+    3.0
+   ],
+   [
+    "OR TOM?",
+    2.5
+   ]
+  ]
+ },
+ {
+  "text": "Follow, I break down one of these every morning and night.",
+  "chunks": [
+   [
+    "FOLLOW,",
+    2.0
+   ],
+   [
+    "I BREAK DOWN",
+    3.0
+   ],
+   [
+    "ONE OF THESE",
+    3.0
+   ],
+   [
+    "EVERY MORNING",
+    4.0
+   ],
+   [
+    "AND NIGHT.",
+    2.0
+   ]
+  ]
+ }
+]
