@@ -1,0 +1,295 @@
+[
+ {
+  "text": "Bruno Mars just broke The Weeknd's Blinding Lights record... but Drake got in the way!",
+  "chunks": [
+   [
+    "BRUNO MARS",
+    4.0
+   ],
+   [
+    "JUST BROKE",
+    3.0
+   ],
+   [
+    "THE WEEKND'S",
+    3.0
+   ],
+   [
+    "BLINDING LIGHTS",
+    4.0
+   ],
+   [
+    "RECORD...",
+    3.0
+   ],
+   [
+    "BUT DRAKE",
+    3.0
+   ],
+   [
+    "GOT IN",
+    2
+   ],
+   [
+    "THE WAY!",
+    2
+   ]
+  ]
+ },
+ {
+  "text": "And get this... he beat it by just 1 week!",
+  "chunks": [
+   [
+    "AND GET THIS...",
+    4.0
+   ],
+   [
+    "HE BEAT IT",
+    3.0
+   ],
+   [
+    "BY JUST",
+    2.0
+   ],
+   [
+    "1 WEEK!",
+    3.0
+   ]
+  ]
+ },
+ {
+  "text": "I Just Might has now spent 49 weeks at number 1 on Billboard's Hot R&B Songs chart.",
+  "chunks": [
+   [
+    "I JUST MIGHT",
+    3.0
+   ],
+   [
+    "HAS NOW SPENT",
+    3.0
+   ],
+   [
+    "49 WEEKS",
+    4.0
+   ],
+   [
+    "AT NO. 1",
+    3.0
+   ],
+   [
+    "ON BILLBOARD'S",
+    3.0
+   ],
+   [
+    "HOT R&B SONGS",
+    5.0
+   ],
+   [
+    "CHART.",
+    1.5
+   ]
+  ]
+ },
+ {
+  "text": "Blinding Lights tapped out at 48.",
+  "chunks": [
+   [
+    "BLINDING LIGHTS",
+    4.0
+   ],
+   [
+    "TAPPED OUT",
+    3.0
+   ],
+   [
+    "AT 48.",
+    3.0
+   ]
+  ]
+ },
+ {
+  "text": "So what did Drake do? In October, he and Don Toliver dropped Solar Eclipse, and it went straight to number 1.",
+  "chunks": [
+   [
+    "SO WHAT DID",
+    2.5
+   ],
+   [
+    "DRAKE DO?",
+    2.5
+   ],
+   [
+    "IN OCTOBER,",
+    3.0
+   ],
+   [
+    "HE AND",
+    1.5
+   ],
+   [
+    "DON TOLIVER",
+    3.5
+   ],
+   [
+    "DROPPED",
+    2.0
+   ],
+   [
+    "SOLAR ECLIPSE,",
+    4.0
+   ],
+   [
+    "AND IT WENT",
+    2.0
+   ],
+   [
+    "STRAIGHT TO",
+    2.5
+   ],
+   [
+    "NO. 1.",
+    3.0
+   ]
+  ]
+ },
+ {
+  "text": "Bruno was off the top for exactly 1 week. Then he took it right back. Lowkey savage!",
+  "chunks": [
+   [
+    "BRUNO WAS",
+    3.0
+   ],
+   [
+    "OFF THE TOP",
+    2.5
+   ],
+   [
+    "FOR EXACTLY",
+    3.5
+   ],
+   [
+    "1 WEEK.",
+    2.5
+   ],
+   [
+    "THEN HE",
+    2.0
+   ],
+   [
+    "TOOK IT",
+    2.0
+   ],
+   [
+    "RIGHT BACK.",
+    2.5
+   ],
+   [
+    "LOWKEY",
+    2.0
+   ],
+   [
+    "SAVAGE!",
+    2.0
+   ]
+  ]
+ },
+ {
+  "text": "But plot twist: on the main chart, the Hot 100, The Weeknd still wins!",
+  "chunks": [
+   [
+    "BUT",
+    1.0
+   ],
+   [
+    "PLOT TWIST",
+    3.0
+   ],
+   [
+    "ON THE",
+    1.5
+   ],
+   [
+    "MAIN CHART,",
+    3.0
+   ],
+   [
+    "THE HOT 100,",
+    4.5
+   ],
+   [
+    "THE WEEKND",
+    2.5
+   ],
+   [
+    "STILL WINS!",
+    3.0
+   ]
+  ]
+ },
+ {
+  "text": "Blinding Lights got 4 weeks at number 1 there. Bruno's song got 3. So yeah, 1 week again!",
+  "chunks": [
+   [
+    "BLINDING LIGHTS",
+    4.0
+   ],
+   [
+    "GOT 4 WEEKS",
+    3.0
+   ],
+   [
+    "AT NO. 1",
+    3.0
+   ],
+   [
+    "THERE.",
+    1.5
+   ],
+   [
+    "BRUNO'S SONG",
+    3.5
+   ],
+   [
+    "GOT 3.",
+    2.5
+   ],
+   [
+    "SO YEAH,",
+    2.5
+   ],
+   [
+    "1 WEEK",
+    2.0
+   ],
+   [
+    "AGAIN!",
+    2.0
+   ]
+  ]
+ },
+ {
+  "text": "So, who takes the W: Bruno, or The Weeknd?",
+  "chunks": [
+   [
+    "SO, WHO",
+    2.0
+   ],
+   [
+    "TAKES THE W",
+    4.0
+   ],
+   [
+    "BRUNO,",
+    2.5
+   ],
+   [
+    "OR",
+    1.0
+   ],
+   [
+    "THE WEEKND?",
+    3.0
+   ]
+  ]
+ }
+]
